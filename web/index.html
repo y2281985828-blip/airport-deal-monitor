@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Airport Deal Monitor：自动汇总国内外机场（代理订阅）与海外 VPN 服务商的公开优惠、免费试用、免费套餐和优惠码。">
+<title>Airport Deal Monitor · 机场与 VPN 优惠监控台</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111a2e'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%2367d3ff' font-family='Arial,sans-serif' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
+
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0a0f1c;--panel:#111a2e;--panel2:#0e1628;--line:#22304d;--line2:#2d3f63;
+  --text:#e9f0ff;--muted:#8fa0c0;--accent:#67d3ff;--accent2:#7c9cff;
+  --green:#4ade80;--teal:#2dd4bf;--amber:#fbbf24;--red:#f87171;--violet:#c4b5fd;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(1200px 500px at 10% -10%,#15264a 0%,transparent 55%),radial-gradient(900px 420px at 100% 0%,#1b1f4a 0%,transparent 50%),var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+main{max-width:1180px;margin:0 auto;padding:26px 16px 64px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.brand h1{font-size:26px;margin:0;letter-spacing:.3px}
+.brand h1 span{color:var(--accent)}
+.brand .sub{color:var(--muted);font-size:13px;margin-top:4px}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{border:1px solid var(--line2);background:rgba(17,26,46,.75);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--muted);white-space:nowrap}
+.pill b{color:var(--text);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:20px 0 6px}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.card .k{font-size:12px;color:var(--muted)}
+.card .v{font-size:24px;font-weight:700;line-height:1.25;margin-top:2px}
+.card .v.green{color:var(--green)}.card .v.teal{color:var(--teal)}.card .v.cyan{color:var(--accent)}.card .v.amber{color:var(--amber)}.card .v.gray{color:var(--muted)}
+.filters{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr;gap:8px;margin:16px 0 8px}
+.filters2{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 14px}
+input[type=search],select{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line2);padding:10px 12px;border-radius:10px;font-size:14px;outline:none}
+input[type=search]:focus,select:focus{border-color:var(--accent)}
+option{background:#0e1628;color:var(--text)}
+.count{color:var(--muted);font-size:13px}
+.check{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;cursor:pointer;user-select:none}
+.check input{accent-color:var(--accent);width:15px;height:15px}
+.btn{background:#16304a;border:1px solid #2d5878;color:#dff4ff;border-radius:8px;padding:6px 11px;cursor:pointer;font-size:13px}
+.btn:hover{background:#1c3c5c}
+.btn.copy{padding:4px 10px;font-size:12px}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.deal{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:8px;position:relative}
+.deal.expired{opacity:.72}
+.deal .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{display:inline-flex;align-items:center;border-radius:7px;padding:2px 8px;font-size:12px;font-weight:600;line-height:1.5;white-space:nowrap}
+.t-cat-free-trial{background:rgba(74,222,128,.16);color:#86efac;border:1px solid rgba(74,222,128,.35)}
+.t-cat-free-plan{background:rgba(45,212,191,.15);color:#5eead4;border:1px solid rgba(45,212,191,.35)}
+.t-cat-newbie{background:rgba(196,181,253,.15);color:#ddd6fe;border:1px solid rgba(196,181,253,.35)}
+.t-cat-coupon{background:rgba(103,211,255,.14);color:#a5e4ff;border:1px solid rgba(103,211,255,.35)}
+.t-cat-limited{background:rgba(251,191,36,.14);color:#fde68a;border:1px solid rgba(251,191,36,.35)}
+.t-region{background:#1a2744;color:#b9c8e6;border:1px solid var(--line2)}
+.t-status-待验证{background:rgba(251,191,36,.14);color:#fcd34d;border:1px solid rgba(251,191,36,.4)}
+.t-status-来源页面确认{background:rgba(45,212,191,.15);color:#5eead4;border:1px solid rgba(45,212,191,.4)}
+.t-status-结算页面确认{background:rgba(74,222,128,.18);color:#86efac;border:1px solid rgba(74,222,128,.45)}
+.t-status-已过期{background:rgba(148,163,184,.14);color:#a7b4cc;border:1px solid rgba(148,163,184,.35);text-decoration:line-through}
+.t-expire-soon{background:rgba(248,113,113,.15);color:#fca5a5;border:1px solid rgba(248,113,113,.4)}
+.deal h3{margin:0;font-size:16.5px;line-height:1.45;font-weight:650;word-break:break-word}
+.deal .desc{color:#cdd8ee;font-size:13.5px;word-break:break-word}
+.code-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#0b1526;border:1px dashed #2f4a72;border-radius:10px;padding:7px 10px}
+.code-row .label{font-size:12px;color:var(--muted)}
+.code{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:15px;font-weight:700;color:#ffe58a;letter-spacing:.4px;word-break:break-all}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;font-size:12.5px;color:var(--muted);margin-top:2px}
+.meta .m b{color:#c9d6ee;font-weight:500}
+.meta .wide{grid-column:1/-1}
+.risk{font-size:12px;color:#fcd34d;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.25);border-radius:8px;padding:5px 8px}
+.note{font-size:12px;color:var(--muted)}
+details.hist{margin-top:2px;font-size:12.5px;color:var(--muted)}
+details.hist summary{cursor:pointer;color:var(--accent);outline:none}
+details.hist ul{margin:6px 0 0;padding-left:18px}
+details.hist li{margin:2px 0}
+.empty{padding:34px 16px;text-align:center;color:var(--muted);grid-column:1/-1;border:1px dashed var(--line2);border-radius:14px}
+.section{margin-top:30px}
+.section h2{font-size:18px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.section h2 small{font-weight:400;color:var(--muted);font-size:12px}
+.src-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}
+table.src{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
+table.src th,table.src td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.src th{color:var(--muted);font-weight:500;background:#0d1526;white-space:nowrap}
+table.src tr:last-child td{border-bottom:none}
+.ok{color:var(--green)}.bad{color:var(--red)}
+.err{color:var(--muted);font-size:12px;word-break:break-all}
+footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px}
+footer p{margin:6px 0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin:6px 0 10px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#16304a;border:1px solid #2f6b90;color:#e6f7ff;padding:9px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:9}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(max-width:960px){.cards{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:1fr 1fr}.filters input[type=search]{grid-column:1/-1}}
+@media(max-width:760px){.list{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.meta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="brand">
+      <h1>Airport Deal Monitor <span>· 机场与 VPN 优惠监控台</span></h1>
+      <div class="sub">自动汇总国内外机场（代理订阅）与海外 VPN 服务商的公开优惠：免费试用 / 免费套餐 / 新人福利 / 优惠码 / 限时活动</div>
+    </div>
+    <div class="pills">
+      <span class="pill" id="updated">数据读取中…</span>
+      <span class="pill" id="nextRun">下次更新：—</span>
+    </div>
+  </header>
+
+  <section class="cards" aria-label="统计">
+    <div class="card"><div class="k">收录服务商</div><div class="v cyan" id="statProviders">—</div></div>
+    <div class="card"><div class="k">有效优惠</div><div class="v" id="statActive">—</div></div>
+    <div class="card"><div class="k">免费试用</div><div class="v green" id="statTrial">—</div></div>
+    <div class="card"><div class="k">免费套餐</div><div class="v teal" id="statPlan">—</div></div>
+    <div class="card"><div class="k">含优惠码</div><div class="v amber" id="statCoupons">—</div></div>
+    <div class="card"><div class="k">历史已过期</div><div class="v gray" id="statExpired">—</div></div>
+  </section>
+
+  <section class="filters" aria-label="筛选">
+    <input id="q" type="search" placeholder="搜索服务商、优惠内容或优惠码…" autocomplete="off">
+    <select id="region" aria-label="地区">
+      <option value="">全部地区</option>
+      <option value="国内">国内</option>
+      <option value="海外">海外</option>
+    </select>
+    <select id="category" aria-label="优惠类型">
+      <option value="">全部优惠类型</option>
+      <option value="免费试用">免费试用</option>
+      <option value="免费套餐">免费套餐</option>
+      <option value="新人福利">新人福利</option>
+      <option value="优惠码/折扣">优惠码/折扣</option>
+      <option value="限时活动">限时活动</option>
+    </select>
+    <select id="status" aria-label="验证状态">
+      <option value="">全部状态</option>
+      <option value="待验证">待验证</option>
+      <option value="来源页面确认">来源页面确认</option>
+      <option value="结算页面确认">结算页面确认</option>
+      <option value="已过期">已过期</option>
+    </select>
+    <select id="sort" aria-label="排序">
+      <option value="priority">免费试用优先</option>
+      <option value="newest">最新发现</option>
+      <option value="checked">最近确认</option>
+      <option value="expiring">即将到期</option>
+    </select>
+  </section>
+  <div class="filters2">
+    <div class="count" id="count">正在加载…</div>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <label class="check"><input type="checkbox" id="showExpired"> 显示历史过期记录</label>
+      <button class="btn" id="reset" type="button">清空筛选</button>
+    </div>
+  </div>
+
+  <section class="list" id="list" aria-live="polite"></section>
+
+  <section class="section" id="sourcesSection">
+    <h2>数据源与最后检查时间 <small id="srcSummary"></small></h2>
+    <div class="src-wrap">
+      <table class="src">
+        <thead><tr><th>数据源</th><th>最近检查（北京时间）</th><th>结果</th><th>解析条数</th><th>备注</th></tr></thead>
+        <tbody id="srcBody"><tr><td colspan="5">加载中…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <div class="legend">
+      <span class="tag t-status-待验证">待验证</span><span>第三方公开页面发现，未在服务商官网确认</span>
+      <span class="tag t-status-来源页面确认">来源页面确认</span><span>服务商官网页面可检测到对应表述</span>
+      <span class="tag t-status-结算页面确认">结算页面确认</span><span>人工在结算页核对过（本项目不会自动下单）</span>
+      <span class="tag t-status-已过期">已过期</span><span>超过有效期或来源中已下架</span>
+    </div>
+    <p>说明：页面展示的是公开网页中自动发现的优惠线索，<b>不代表优惠码一定可用，也不代表服务商安全可靠</b>。优惠码以服务商官网结算页实际结果为准，请勿大额年付。</p>
+    <p>「官网入口」链接来自来源页面，可能包含推广参数；本项目仅整理公开信息，不提供代理节点，不代注册账号、不提交订单。数据每 6 小时由 GitHub Actions 自动更新，网页由 GitHub Pages 免费托管。</p>
+    <p id="repoLine"></p>
+  </footer>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var REPO_URL = "https://github.com/y2281985828-blip/airport-deal-monitor";
+  var CAT_ORDER = {"免费试用":0,"免费套餐":1,"新人福利":2,"优惠码/折扣":3,"限时活动":4};
+  var CAT_CLASS = {"免费试用":"t-cat-free-trial","免费套餐":"t-cat-free-plan","新人福利":"t-cat-newbie","优惠码/折扣":"t-cat-coupon","限时活动":"t-cat-limited"};
+  var data = null, deals = [];
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function fmt(iso){
+    if(!iso) return "—";
+    var d = new Date(iso);
+    if(isNaN(d.getTime())) return "—";
+    try{
+      return new Intl.DateTimeFormat("zh-CN",{timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(d).replace(/\//g,"-");
+    }catch(e){ return d.toLocaleString("zh-CN"); }
+  }
+  function dateOnly(iso){
+    if(!iso) return "";
+    return String(iso).slice(0,10);
+  }
+  function daysLeft(iso){
+    if(!iso) return null;
+    var end = new Date(iso + "T23:59:59+08:00");
+    var now = new Date();
+    return Math.ceil((end - now) / 86400000);
+  }
+  function isExpired(d){ return d.status === "已过期"; }
+
+  function toast(msg){
+    var t = $("toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove("show"); }, 1800);
+  }
+
+  function copyText(text, btn){
+    function done(ok){
+      if(ok){ toast("已复制：" + text); if(btn){ btn.textContent = "已复制"; setTimeout(function(){ btn.textContent = "复制"; }, 1500); } }
+      else { toast("复制失败，请长按或手动选择优惠码"); }
+    }
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){ done(true); }).catch(function(){ done(fallbackCopy(text)); });
+    } else { done(fallbackCopy(text)); }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.top="-1000px";
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta); return ok;
+    }catch(e){ return false; }
+  }
+
+  function buildHistory(d){
+    var h = d.history || [];
+    if(!h.length) return "";
+    var items = h.slice().reverse().map(function(e){
+      return "<li><b>" + esc(e.event) + "</b> · " + esc(fmt(e.at)) + (e.detail ? " — " + esc(e.detail) : "") + "</li>";
+    }).join("");
+    return "<details class=\"hist\"><summary>历史记录（" + h.length + " 条）</summary><ul>" + items + "</ul></details>";
+  }
+
+  function card(d){
+    var exp = isExpired(d);
+    var cls = exp ? "deal expired" : "deal";
+    var badges = "";
+    badges += "<span class=\"tag " + (CAT_CLASS[d.category] || "t-region") + "\">" + esc(d.category) + "</span>";
+    badges += "<span class=\"tag t-region\">" + esc(d.region) + "</span>";
+    badges += "<span class=\"tag t-status-" + esc(d.status) + "\">" + esc(d.status) + "</span>";
+    if(!exp && d.expires_at){
+      var dl = daysLeft(d.expires_at);
+      if(dl !== null && dl <= 3) badges += "<span class=\"tag t-expire-soon\">" + (dl <= 0 ? "今日到期" : "剩 " + dl + " 天") + "</span>";
+    }
+    var html = "<article class=\"" + cls + "\" data-id=\"" + esc(d.id) + "\">";
+    html += "<div class=\"badges\">" + badges + "</div>";
+    html += "<h3>" + esc(d.title || d.provider) + "</h3>";
+    html += "<div class=\"desc\">" + esc(d.description) + "</div>";
+    if(d.coupon_code){
+      html += "<div class=\"code-row\"><span class=\"label\">优惠码</span><span class=\"code\">" + esc(d.coupon_code) + "</span>" +
+              "<button class=\"btn copy\" type=\"button\" data-copy=\"" + esc(d.coupon_code) + "\">复制</button></div>";
+    }
+    html += "<div class=\"meta\">";
+    html += "<div class=\"m\"><b>首次发现：</b>" + esc(fmt(d.first_seen)) + "</div>";
+    html += "<div class=\"m\"><b>最后确认：</b>" + esc(fmt(d.last_seen || d.last_checked)) + "</div>";
+    if(d.expires_at){
+      var dl2 = daysLeft(d.expires_at);
+      var expTxt = dateOnly(d.expires_at);
+      if(exp) expTxt += "（已过期）";
+      else if(dl2 !== null) expTxt += "（" + (dl2 <= 0 ? "今天到期" : "剩 " + dl2 + " 天") + "）";
+      html += "<div class=\"m\"><b>有效期：</b>" + esc(expTxt) + "</div>";
+    } else if(d.expiry_text){
+      html += "<div class=\"m\"><b>有效期：</b>" + esc(d.expiry_text) + "</div>";
+    } else {
+      html += "<div class=\"m\"><b>有效期：</b>未标注</div>";
+    }
+    html += "<div class=\"m\"><b>来源：</b><a href=\"" + esc(d.source_url) + "\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">" + esc(d.source_name) + " ↗</a></div>";
+    if(d.provider_url && d.provider_url !== d.source_url){
+      html += "<div class=\"m wide\"><b>官网/入口：</b><a href=\"" + esc(d.provider_url) + "\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">" + esc(d.provider_url) + " ↗</a></div>";
+    }
+    if(d.status_note){ html += "<div class=\"m wide note\">状态说明：" + esc(d.status_note) + "</div>"; }
+    html += "</div>";
+    if(d.risk_flag){ html += "<div class=\"risk\">风险提示：" + esc(d.risk_flag) + "</div>"; }
+    html += buildHistory(d);
+    html += "</article>";
+    return html;
+  }
+
+  function sortDeals(rows){
+    var mode = $("sort").value;
+    var arr = rows.slice();
+    if(mode === "newest"){
+      arr.sort(function(a,b){ return (b.first_seen||"").localeCompare(a.first_seen||""); });
+    } else if(mode === "checked"){
+      arr.sort(function(a,b){ return (b.last_seen||"").localeCompare(a.last_seen||""); });
+    } else if(mode === "expiring"){
+      arr.sort(function(a,b){
+        var ae = a.expires_at || "9999-12-31", be = b.expires_at || "9999-12-31";
+        if(ae !== be) return ae < be ? -1 : 1;
+        return (b.last_seen||"").localeCompare(a.last_seen||"");
+      });
+    } else {
+      arr.sort(function(a,b){
+        var ca = CAT_ORDER[a.category] == null ? 9 : CAT_ORDER[a.category];
+        var cb = CAT_ORDER[b.category] == null ? 9 : CAT_ORDER[b.category];
+        if(ca !== cb) return ca - cb;
+        var ae = a.expires_at || "9999-12-31", be = b.expires_at || "9999-12-31";
+        if(ae !== be) return ae < be ? -1 : 1;
+        return (b.last_seen||"").localeCompare(a.last_seen||"");
+      });
+    }
+    return arr;
+  }
+
+  function render(){
+    if(!data) return;
+    var q = $("q").value.trim().toLowerCase();
+    var reg = $("region").value, cat = $("category").value, st = $("status").value;
+    var showExpired = $("showExpired").checked;
+    var rows = deals.filter(function(d){
+      if(st && d.status !== st) return false;
+      if(!st && !showExpired && isExpired(d)) return false;
+      if(reg && d.region !== reg) return false;
+      if(cat && d.category !== cat) return false;
+      if(q){
+        var hay = [d.provider, d.title, d.description, d.coupon_code || "", d.region, d.category, d.source_name].join(" ").toLowerCase();
+        if(hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+    rows = sortDeals(rows);
+    $("count").textContent = "显示 " + rows.length + " / 共 " + deals.length + " 条记录（有效 " + deals.filter(function(d){return !isExpired(d);}).length + " 条，历史过期 " + deals.filter(isExpired).length + " 条）";
+    $("list").innerHTML = rows.length ? rows.map(card).join("") : "<div class=\"empty\">没有符合条件的优惠记录。试试清空筛选条件，或勾选「显示历史过期记录」。</div>";
+  }
+
+  function fillStats(){
+    var s = data.stats || {};
+    $("statProviders").textContent = s.providers != null ? s.providers : "—";
+    $("statActive").textContent = s.deals_active != null ? s.deals_active : "—";
+    $("statTrial").textContent = s.free_trial != null ? s.free_trial : "—";
+    $("statPlan").textContent = s.free_plan != null ? s.free_plan : "—";
+    $("statCoupons").textContent = s.coupon_codes != null ? s.coupon_codes : "—";
+    $("statExpired").textContent = s.deals_expired != null ? s.deals_expired : "—";
+  }
+
+  function fillSources(){
+    var srcs = data.sources || [];
+    var okN = srcs.filter(function(s){ return s.ok; }).length;
+    $("srcSummary").textContent = "（" + okN + " / " + srcs.length + " 个来源最近一次检查成功）";
+    $("srcBody").innerHTML = srcs.slice().sort(function(a,b){ return (b.ok?1:0)-(a.ok?1:0); }).map(function(s){
+      return "<tr><td><a href=\"" + esc(s.url) + "\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">" + esc(s.name) + "</a></td>" +
+        "<td>" + esc(fmt(s.last_checked)) + "</td>" +
+        "<td class=\"" + (s.ok ? "ok" : "bad") + "\">" + (s.ok ? "成功" : "失败") + (s.http_status ? " · HTTP " + esc(s.http_status) : "") + "</td>" +
+        "<td>" + esc(s.items_seen == null ? "—" : s.items_seen) + "</td>" +
+        "<td class=\"err\">" + esc(s.ok ? "" : (s.error || "")) + "</td></tr>";
+    }).join("") || "<tr><td colspan=\"5\">暂无记录</td></tr>";
+  }
+
+  function fillHeader(){
+    $("updated").innerHTML = "数据更新：<b>" + esc(fmt(data.generated_at)) + "</b>";
+    var nr = data.schedule && data.schedule.next_run_cst;
+    if(nr){
+      $("nextRun").innerHTML = "下次自动更新：<b>" + esc(fmt(nr)) + "</b>（每 6 小时）";
+    }
+    if(REPO_URL){ $("repoLine").innerHTML = "项目仓库：<a href=\"" + REPO_URL + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + REPO_URL.replace("https://","") + " ↗</a> · 数据文件：<a href=\"./deals.json\">deals.json</a>"; }
+  }
+
+  function init(){
+    fetch("./deals.json", {cache:"no-store"})
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        data = j; deals = Array.isArray(j.deals) ? j.deals : [];
+        fillHeader(); fillStats(); fillSources(); render();
+      })
+      .catch(function(e){
+        $("list").innerHTML = "<div class=\"empty\">数据文件 deals.json 读取失败（" + esc(e.message) + "）。请等待 GitHub Actions 首次运行完成后刷新页面。</div>";
+        $("count").textContent = "加载失败";
+      });
+  }
+
+  ["q","region","category","status","sort","showExpired"].forEach(function(id){
+    var el = $(id);
+    el.addEventListener(id === "q" ? "input" : "change", render);
+  });
+  $("reset").addEventListener("click", function(){
+    $("q").value = ""; $("region").value = ""; $("category").value = ""; $("status").value = "";
+    $("sort").value = "priority"; $("showExpired").checked = false; render();
+  });
+  $("list").addEventListener("click", function(ev){
+    var t = ev.target;
+    if(t && t.classList && t.classList.contains("copy") && t.dataset.copy){
+      copyText(t.dataset.copy, t);
+    }
+  });
+  init();
+})();
+</script>
+</body>
+</html>
