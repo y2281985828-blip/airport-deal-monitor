@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Airport Deal Monitor：自动汇总国内外机场（代理订阅）与海外 VPN 服务商的公开优惠、免费试用、免费套餐和优惠码。">
 <title>Airport Deal Monitor · 机场与 VPN 优惠监控台</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111a2e'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%2367d3ff' font-family='Arial,sans-serif' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f6efe1' stroke='%23d9c9ab' stroke-width='3'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23b45309' font-family='Arial,sans-serif' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
 
 <style>
 :root{
-  color-scheme:dark;
-  --bg:#0a0f1c;--panel:#111a2e;--panel2:#0e1628;--line:#22304d;--line2:#2d3f63;
-  --text:#e9f0ff;--muted:#8fa0c0;--accent:#67d3ff;--accent2:#7c9cff;
-  --green:#4ade80;--teal:#2dd4bf;--amber:#fbbf24;--red:#f87171;--violet:#c4b5fd;
+  color-scheme:light;
+  --bg:#f6efe1;--panel:#fffdf8;--panel2:#fbf5ea;--line:#e7dbc4;--line2:#d9c9ab;
+  --text:#3b3125;--muted:#8b7d68;--accent:#b45309;--accent2:#c2410c;
+  --green:#15803d;--teal:#0f766e;--amber:#b45309;--red:#b91c1c;--violet:#6d28d9;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:radial-gradient(1200px 500px at 10% -10%,#15264a 0%,transparent 55%),radial-gradient(900px 420px at 100% 0%,#1b1f4a 0%,transparent 50%),var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+body{margin:0;background:radial-gradient(1100px 480px at 8% -10%,#fff8e9 0%,transparent 60%),radial-gradient(900px 420px at 100% 0%,#fdf1dc 0%,transparent 55%),var(--bg);color:var(--text);font:15px/1.65 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
 main{max-width:1180px;margin:0 auto;padding:26px 16px 64px}
@@ -25,49 +25,51 @@ main{max-width:1180px;margin:0 auto;padding:26px 16px 64px}
 .brand h1 span{color:var(--accent)}
 .brand .sub{color:var(--muted);font-size:13px;margin-top:4px}
 .pills{display:flex;gap:8px;flex-wrap:wrap}
-.pill{border:1px solid var(--line2);background:rgba(17,26,46,.75);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--muted);white-space:nowrap}
+.pill{border:1px solid var(--line2);background:rgba(255,253,248,.85);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--muted);white-space:nowrap}
 .pill b{color:var(--text);font-weight:600}
 .cards{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:20px 0 6px}
-.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 1px 2px rgba(120,90,40,.06)}
 .card .k{font-size:12px;color:var(--muted)}
 .card .v{font-size:24px;font-weight:700;line-height:1.25;margin-top:2px}
 .card .v.green{color:var(--green)}.card .v.teal{color:var(--teal)}.card .v.cyan{color:var(--accent)}.card .v.amber{color:var(--amber)}.card .v.gray{color:var(--muted)}
 .filters{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr;gap:8px;margin:16px 0 8px}
 .filters2{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 14px}
-input[type=search],select{width:100%;background:var(--panel2);color:var(--text);border:1px solid var(--line2);padding:10px 12px;border-radius:10px;font-size:14px;outline:none}
+input[type=search],select{width:100%;background:var(--panel);color:var(--text);border:1px solid var(--line2);padding:10px 12px;border-radius:10px;font-size:14px;outline:none}
 input[type=search]:focus,select:focus{border-color:var(--accent)}
-option{background:#0e1628;color:var(--text)}
+option{background:#fffdf8;color:var(--text)}
 .count{color:var(--muted);font-size:13px}
 .check{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;cursor:pointer;user-select:none}
 .check input{accent-color:var(--accent);width:15px;height:15px}
-.btn{background:#16304a;border:1px solid #2d5878;color:#dff4ff;border-radius:8px;padding:6px 11px;cursor:pointer;font-size:13px}
-.btn:hover{background:#1c3c5c}
+.btn{background:#f3e8d3;border:1px solid #d8c39c;color:#5a4324;border-radius:8px;padding:6px 11px;cursor:pointer;font-size:13px}
+.btn:hover{background:#ecdec2}
 .btn.copy{padding:4px 10px;font-size:12px}
 .list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.deal{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:8px;position:relative}
+.deal{background:linear-gradient(180deg,#fffefb,var(--panel2));border:1px solid var(--line);border-radius:14px;padding:14px 15px;display:flex;flex-direction:column;gap:8px;position:relative;box-shadow:0 1px 3px rgba(120,90,40,.07)}
 .deal.expired{opacity:.72}
 .deal .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .tag{display:inline-flex;align-items:center;border-radius:7px;padding:2px 8px;font-size:12px;font-weight:600;line-height:1.5;white-space:nowrap}
-.t-cat-free-trial{background:rgba(74,222,128,.16);color:#86efac;border:1px solid rgba(74,222,128,.35)}
-.t-cat-free-plan{background:rgba(45,212,191,.15);color:#5eead4;border:1px solid rgba(45,212,191,.35)}
-.t-cat-newbie{background:rgba(196,181,253,.15);color:#ddd6fe;border:1px solid rgba(196,181,253,.35)}
-.t-cat-coupon{background:rgba(103,211,255,.14);color:#a5e4ff;border:1px solid rgba(103,211,255,.35)}
-.t-cat-limited{background:rgba(251,191,36,.14);color:#fde68a;border:1px solid rgba(251,191,36,.35)}
-.t-region{background:#1a2744;color:#b9c8e6;border:1px solid var(--line2)}
-.t-status-待验证{background:rgba(251,191,36,.14);color:#fcd34d;border:1px solid rgba(251,191,36,.4)}
-.t-status-来源页面确认{background:rgba(45,212,191,.15);color:#5eead4;border:1px solid rgba(45,212,191,.4)}
-.t-status-结算页面确认{background:rgba(74,222,128,.18);color:#86efac;border:1px solid rgba(74,222,128,.45)}
-.t-status-已过期{background:rgba(148,163,184,.14);color:#a7b4cc;border:1px solid rgba(148,163,184,.35);text-decoration:line-through}
-.t-expire-soon{background:rgba(248,113,113,.15);color:#fca5a5;border:1px solid rgba(248,113,113,.4)}
+.t-cat-free-trial{background:#e8f3e6;color:#1f6b34;border:1px solid #b9d9b7}
+.t-cat-free-plan{background:#e2f1ee;color:#0f655c;border:1px solid #a9d4cd}
+.t-cat-newbie{background:#ece6f8;color:#5b3fa8;border:1px solid #cbbce9}
+.t-cat-coupon{background:#fbeedd;color:#9a4a0c;border:1px solid #e7c79b}
+.t-cat-limited{background:#f9edd2;color:#8a5a00;border:1px solid #e3c989}
+.t-region{background:#efe7d6;color:#5f513b;border:1px solid var(--line2)}
+.t-status-待验证{background:#fbf0d5;color:#8a5a00;border:1px solid #e3c989}
+.t-status-来源页面确认{background:#e2f1ee;color:#0f655c;border:1px solid #a9d4cd}
+.t-status-结算页面确认{background:#e8f3e6;color:#1f6b34;border:1px solid #b9d9b7}
+.t-status-已过期{background:#efe9dd;color:#8b7d68;border:1px solid #d6c9b0;text-decoration:line-through}
+.t-expire-soon{background:#fbe6e0;color:#a02a1a;border:1px solid #e5b3a6}
 .deal h3{margin:0;font-size:16.5px;line-height:1.45;font-weight:650;word-break:break-word}
-.deal .desc{color:#cdd8ee;font-size:13.5px;word-break:break-word}
-.code-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#0b1526;border:1px dashed #2f4a72;border-radius:10px;padding:7px 10px}
+.deal .desc{color:#5c4f3d;font-size:13.5px;word-break:break-word}
+.code-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#fbf4e3;border:1px dashed #d8b98a;border-radius:10px;padding:7px 10px}
 .code-row .label{font-size:12px;color:var(--muted)}
-.code{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:15px;font-weight:700;color:#ffe58a;letter-spacing:.4px;word-break:break-all}
+.code{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:15px;font-weight:700;color:#9a3412;letter-spacing:.4px;word-break:break-all}
+.code-row.none{background:#faf6ee;border-color:#e2d7c2}
+.code-row.none .code{font-family:inherit;font-size:13px;font-weight:500;color:#a4977f;letter-spacing:0}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;font-size:12.5px;color:var(--muted);margin-top:2px}
-.meta .m b{color:#c9d6ee;font-weight:500}
+.meta .m b{color:#4c4030;font-weight:500}
 .meta .wide{grid-column:1/-1}
-.risk{font-size:12px;color:#fcd34d;background:rgba(251,191,36,.08);border:1px solid rgba(251,191,36,.25);border-radius:8px;padding:5px 8px}
+.risk{font-size:12px;color:#8a5a00;background:#fbf0d5;border:1px solid #e3c989;border-radius:8px;padding:5px 8px}
 .note{font-size:12px;color:var(--muted)}
 details.hist{margin-top:2px;font-size:12.5px;color:var(--muted)}
 details.hist summary{cursor:pointer;color:var(--accent);outline:none}
@@ -80,14 +82,14 @@ details.hist li{margin:2px 0}
 .src-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}
 table.src{width:100%;border-collapse:collapse;font-size:13px;min-width:760px}
 table.src th,table.src td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-table.src th{color:var(--muted);font-weight:500;background:#0d1526;white-space:nowrap}
+table.src th{color:var(--muted);font-weight:500;background:#f3ead8;white-space:nowrap}
 table.src tr:last-child td{border-bottom:none}
 .ok{color:var(--green)}.bad{color:var(--red)}
 .err{color:var(--muted);font-size:12px;word-break:break-all}
 footer{margin-top:34px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px}
 footer p{margin:6px 0}
 .legend{display:flex;flex-wrap:wrap;gap:6px 12px;margin:6px 0 10px}
-.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#16304a;border:1px solid #2f6b90;color:#e6f7ff;padding:9px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:9}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#3f3324;border:1px solid #5b4a33;color:#fdf6e8;padding:9px 16px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:.2s;z-index:9}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media(max-width:960px){.cards{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:1fr 1fr}.filters input[type=search]{grid-column:1/-1}}
 @media(max-width:760px){.list{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.meta{grid-template-columns:1fr}}
@@ -170,6 +172,7 @@ footer p{margin:6px 0}
       <span class="tag t-status-来源页面确认">来源页面确认</span><span>服务商官网页面可检测到对应表述</span>
       <span class="tag t-status-结算页面确认">结算页面确认</span><span>人工在结算页核对过（本项目不会自动下单）</span>
       <span class="tag t-status-已过期">已过期</span><span>超过有效期或来源中已下架</span>
+      <span class="tag t-cat-free-trial">免费试用</span><span>仅展示明确标注 7 天及以上的试用，1 天 / 24 小时 / 3 小时等短试用已筛掉</span>
     </div>
     <p>说明：页面展示的是公开网页中自动发现的优惠线索，<b>不代表优惠码一定可用，也不代表服务商安全可靠</b>。优惠码以服务商官网结算页实际结果为准，请勿大额年付。</p>
     <p>「官网入口」链接来自来源页面，可能包含推广参数；本项目仅整理公开信息，不提供代理节点，不代注册账号、不提交订单。数据每 6 小时由 GitHub Actions 自动更新，网页由 GitHub Pages 免费托管。</p>
@@ -263,8 +266,11 @@ footer p{margin:6px 0}
     if(d.coupon_code){
       html += "<div class=\"code-row\"><span class=\"label\">优惠码</span><span class=\"code\">" + esc(d.coupon_code) + "</span>" +
               "<button class=\"btn copy\" type=\"button\" data-copy=\"" + esc(d.coupon_code) + "\">复制</button></div>";
+    } else {
+      html += "<div class=\"code-row none\"><span class=\"label\">优惠码</span><span class=\"code\">无</span><span class=\"label\">该优惠无需优惠码，或来源未提供优惠码</span></div>";
     }
     html += "<div class=\"meta\">";
+    if(d.trial_days){ html += "<div class=\"m\"><b>试用时长：</b>" + esc(d.trial_days) + " 天</div>"; }
     html += "<div class=\"m\"><b>首次发现：</b>" + esc(fmt(d.first_seen)) + "</div>";
     html += "<div class=\"m\"><b>最后确认：</b>" + esc(fmt(d.last_seen || d.last_checked)) + "</div>";
     if(d.expires_at){
