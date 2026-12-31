@@ -22,6 +22,7 @@ import sqlite3
 import sys
 import time
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse, urlunparse
@@ -64,6 +65,55 @@ STATUS_EXPIRED = "已过期"
 RISK_THIRD_PARTY = "第三方汇总信息，非服务商官方页面，请以官网结算页为准"
 RISK_UNVERIFIED_OFFICIAL = "官方页面暂未检测到原文，可能已调整或结束"
 RISK_MISSING = "本次检查未在来源中发现，可能已下架"
+
+# 免费试用筛选：只保留时长为「明确标注 >= 7 天」的试用；1 天 / 24 小时 / 3 小时 / 未标注时长的试用不导出到网页。
+TRIAL_MIN_DAYS = 7
+_TRIAL_CN_NUM = {"一": 1, "二": 2, "两": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+_TRIAL_DURATION_PATTERNS = [
+    (re.compile(r"(?<![\d年月])(\d+(?:\.\d+)?)\s*[-–]?\s*(?:天|日)"), 1.0),
+    (re.compile(r"(?<![\d.])(\d+(?:\.\d+)?)\s*[-–]?\s*(?:个小时|小时|h(?![a-z]))", re.I), 1 / 24),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*[-–]?\s*(?:周|星期|weeks?(?![a-z]))", re.I), 7.0),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*个月"), 30.0),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*[-–]?\s*days?(?![a-z])", re.I), 1.0),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*[-–]?\s*hours?(?![a-z])", re.I), 1 / 24),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*[-–]?\s*months?(?![a-z])", re.I), 30.0),
+    (re.compile(r"(\d+(?:\.\d+)?)\s*(?:分钟|minutes?(?![a-z])|mins?(?![a-z]))", re.I), 1 / 1440),
+]
+_TRIAL_CN_DAY_RE = re.compile(r"([一二两三四五六七八九十])天")
+_TRIAL_CN_WEEK_RE = re.compile(r"([一二两三四五六七八九十])周")
+
+
+def trial_duration_days(text: str) -> float | None:
+    """从优惠文案中解析试用时长（天）。没有明确时长时返回 None。"""
+    t = clean_text(text or "")
+    if not t:
+        return None
+    vals: list[float] = []
+    for rx, mult in _TRIAL_DURATION_PATTERNS:
+        for m in rx.finditer(t):
+            try:
+                vals.append(float(m.group(1)) * mult)
+            except ValueError:
+                continue
+    for m in _TRIAL_CN_DAY_RE.finditer(t):
+        n = _TRIAL_CN_NUM.get(m.group(1))
+        if n:
+            vals.append(float(n))
+    for m in _TRIAL_CN_WEEK_RE.finditer(t):
+        n = _TRIAL_CN_NUM.get(m.group(1))
+        if n:
+            vals.append(float(n) * 7.0)
+    if not vals:
+        return None
+    return round(max(vals), 2)
+
+
+def trial_kept(deal: dict) -> bool:
+    """免费试用类：仅保留明确标注 >= TRIAL_MIN_DAYS 天的条目；其他分类不受影响。"""
+    if deal.get("category") != CAT_FREE_TRIAL:
+        return True
+    days = trial_duration_days(" ".join(str(x or "") for x in (deal.get("title"), deal.get("description"), deal.get("evidence"))))
+    return days is not None and days >= TRIAL_MIN_DAYS
 
 # ---------------------------------------------------------------------------
 # Text patterns
@@ -1165,7 +1215,7 @@ def export_json(conn, now_dt: datetime | None = None, run_meta: dict | None = No
     deals = []
     for r in rows:
         hist = events.get(r["id"], [])[-8:]
-        deals.append({
+        item = {
             "id": r["id"], "provider": r["provider"], "region": r["region"], "title": r["title"],
             "category": r["category"], "coupon_code": r["coupon_code"], "description": r["description"],
             "evidence": r["evidence"], "source_id": r["source_id"], "source_name": r["source_name"],
@@ -1174,7 +1224,14 @@ def export_json(conn, now_dt: datetime | None = None, run_meta: dict | None = No
             "risk_flag": r["risk_flag"], "expires_at": r["expires_at"], "expiry_text": r["expiry_text"],
             "first_seen": r["first_seen"], "last_seen": r["last_seen"], "last_checked": r["last_checked"],
             "history": hist,
-        })
+        }
+        if r["category"] == CAT_FREE_TRIAL:
+            days = trial_duration_days(" ".join(str(x or "") for x in (r["title"], r["description"], r["evidence"])))
+            if days is None or days < TRIAL_MIN_DAYS:
+                continue  # 少于 7 天（或未标注时长）的试用不展示到网页，数据库仍保留历史记录
+            item["trial_days"] = days
+        deals.append(item)
+    excluded_trials = sum(1 for r in rows if r["category"] == CAT_FREE_TRIAL) - sum(1 for d in deals if d["category"] == CAT_FREE_TRIAL)
 
     def sort_key(d):
         active = 0 if d["status"] != STATUS_EXPIRED else 1
@@ -1196,6 +1253,17 @@ def export_json(conn, now_dt: datetime | None = None, run_meta: dict | None = No
     prov_rows = [dict(r) for r in conn.execute(
         "SELECT provider, region, source_count, deal_count, active_count, coupon_count, first_seen, last_seen FROM providers ORDER BY active_count DESC, deal_count DESC, provider")]
 
+    # Re-aggregate provider stats from the exported (filtered) deals so dropped short trials are not counted.
+    deal_cnt = Counter(d["provider"] for d in deals)
+    active_cnt = Counter(d["provider"] for d in active)
+    coupon_cnt = Counter(d["provider"] for d in active if d.get("coupon_code"))
+    prov_rows = [p for p in prov_rows if deal_cnt.get(p["provider"], 0) > 0]
+    for p in prov_rows:
+        p["deal_count"] = deal_cnt.get(p["provider"], 0)
+        p["active_count"] = active_cnt.get(p["provider"], 0)
+        p["coupon_count"] = coupon_cnt.get(p["provider"], 0)
+    prov_rows.sort(key=lambda p: (-p["active_count"], -p["deal_count"], p["provider"]))
+
     stats = {
         "providers": sum(1 for p in prov_rows if p["active_count"] > 0),
         "providers_all": len(prov_rows),
@@ -1203,6 +1271,8 @@ def export_json(conn, now_dt: datetime | None = None, run_meta: dict | None = No
         "deals_active": len(active),
         "deals_expired": len(expired),
         "free_trial": sum(1 for d in active if d["category"] == CAT_FREE_TRIAL),
+        "free_trial_min_days": TRIAL_MIN_DAYS,
+        "free_trial_filtered_out": excluded_trials,
         "free_plan": sum(1 for d in active if d["category"] == CAT_FREE_PLAN),
         "newbie": sum(1 for d in active if d["category"] == CAT_NEWBIE),
         "coupon_category": sum(1 for d in active if d["category"] == CAT_COUPON),
@@ -1250,7 +1320,7 @@ def write_summary(payload: dict, results: list):
         f"- 生成时间：{payload['generated_at_cst']} (UTC+8)",
         f"- 下次自动更新：{sched['next_run_cst']} (UTC+8，cron `{sched['cron']}` UTC，GitHub 定时任务可能有延迟)",
         f"- 服务商：{stats['providers']} 家　有效优惠：{stats['deals_active']} 条（历史已过期：{stats['deals_expired']} 条）",
-        f"- 免费试用：{stats['free_trial']}　免费套餐：{stats['free_plan']}　新人福利：{stats['newbie']}　优惠码/折扣：{stats['coupon_category']}　含优惠码：{stats['coupon_codes']}",
+        f"- 免费试用：{stats['free_trial']}（仅保留明确标注 ≥{stats.get('free_trial_min_days', 7)} 天的试用，已筛掉 {stats.get('free_trial_filtered_out', 0)} 条短试用/未标时长试用）　免费套餐：{stats['free_plan']}　新人福利：{stats['newbie']}　优惠码/折扣：{stats['coupon_category']}　含优惠码：{stats['coupon_codes']}",
         f"- 状态分布：待验证 {stats['by_status'].get(STATUS_PENDING, 0)}　来源页面确认 {stats['by_status'].get(STATUS_SOURCE, 0)}　结算页面确认 {stats['by_status'].get(STATUS_CHECKOUT, 0)}　已过期 {stats['by_status'].get(STATUS_EXPIRED, 0)}",
         "",
         "| 来源 | 状态 | 解析条数 | 新增 | 检查时间(UTC) | 备注 |",
