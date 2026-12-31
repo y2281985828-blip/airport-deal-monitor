@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-31T13:14:09+00:00",
- "generated_at_cst": "2026-12-31T21:14:09+08:00",
+ "generated_at": "2026-12-31T23:32:34+00:00",
+ "generated_at_cst": "2027-01-01T07:32:34+08:00",
  "schedule": {
   "cron": "17 */6 * * *",
   "cron_timezone": "UTC",
-  "next_run_cst": "2027-01-01T02:17:00+08:00"
+  "next_run_cst": "2027-01-01T08:17:00+08:00"
  },
  "stats": {
-  "providers": 62,
-  "providers_all": 64,
-  "deals_total": 103,
-  "deals_active": 90,
-  "deals_expired": 13,
+  "providers": 58,
+  "providers_all": 66,
+  "deals_total": 105,
+  "deals_active": 77,
+  "deals_expired": 28,
   "free_trial": 1,
   "free_trial_min_days": 7,
   "free_trial_filtered_out": 11,
   "free_plan": 8,
   "newbie": 7,
-  "coupon_category": 74,
+  "coupon_category": 61,
   "limited": 0,
-  "coupon_codes": 77,
-  "coupon_codes_all": 90,
+  "coupon_codes": 63,
+  "coupon_codes_all": 91,
   "by_status": {
-   "待验证": 83,
+   "待验证": 70,
    "来源页面确认": 7,
    "结算页面确认": 0,
-   "已过期": 13
+   "已过期": 28
   },
   "by_region": {
-   "国内": 83,
+   "国内": 70,
    "海外": 7
   }
  },
@@ -37,7 +37,7 @@
    "id": "hotspotshield-free",
    "name": "Hotspot Shield 官网",
    "url": "https://www.hotspotshield.com/free-vpn/",
-   "last_checked": "2026-12-31T13:14:09+00:00",
+   "last_checked": "2026-12-31T23:32:34+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -47,7 +47,7 @@
    "id": "privadovpn-free",
    "name": "PrivadoVPN 官网",
    "url": "https://privadovpn.com/",
-   "last_checked": "2026-12-31T13:14:08+00:00",
+   "last_checked": "2026-12-31T23:32:33+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -57,7 +57,7 @@
    "id": "protonvpn-free",
    "name": "Proton VPN 官网",
    "url": "https://protonvpn.com/free-vpn",
-   "last_checked": "2026-12-31T13:14:06+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -67,7 +67,7 @@
    "id": "tunnelbear-free",
    "name": "TunnelBear 官网",
    "url": "https://www.tunnelbear.com/pricing",
-   "last_checked": "2026-12-31T13:14:07+00:00",
+   "last_checked": "2026-12-31T23:32:33+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -77,17 +77,17 @@
    "id": "vpspo-coupons",
    "name": "VPSPO 机场优惠码动态（GitHub tbnei）",
    "url": "https://raw.githubusercontent.com/tbnei/JiChangTuiJian/main/README.md",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "ok": true,
    "http_status": 200,
-   "items_seen": 56,
+   "items_seen": 58,
    "error": null
   },
   {
    "id": "windscribe-free",
    "name": "Windscribe 官网",
    "url": "https://windscribe.com/features/free-vpn",
-   "last_checked": "2026-12-31T13:14:09+00:00",
+   "last_checked": "2026-12-31T23:32:34+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -97,7 +97,7 @@
    "id": "zoogvpn-free",
    "name": "ZoogVPN 官网",
    "url": "https://zoogvpn.com/free-vpn/",
-   "last_checked": "2026-12-31T13:14:07+00:00",
+   "last_checked": "2026-12-31T23:32:33+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -107,7 +107,7 @@
    "id": "hideme-free",
    "name": "hide.me 官网",
    "url": "https://hide.me/en/free-vpn",
-   "last_checked": "2026-12-31T13:14:07+00:00",
+   "last_checked": "2026-12-31T23:32:32+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -117,7 +117,7 @@
    "id": "vikutorika-airports",
    "name": "个人机场与订阅汇总（GitHub Vikutorika）",
    "url": "https://raw.githubusercontent.com/Vikutorika/Airports/master/README.md",
-   "last_checked": "2026-12-31T13:14:06+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -127,7 +127,7 @@
    "id": "zuimengyun-airports",
    "name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
    "url": "https://raw.githubusercontent.com/zuimengyun/pianyijichang/main/README.md",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 6,
@@ -137,7 +137,7 @@
    "id": "jctz123-coupons",
    "name": "机场优惠码大全（GitHub jctz123）",
    "url": "https://raw.githubusercontent.com/jctz123/jichangtizi-youhuima/main/README.md",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 33,
@@ -147,7 +147,7 @@
    "id": "everett-airports",
    "name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
    "url": "https://raw.githubusercontent.com/everett7623/airport-recommendations-2026/main/README.md",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 11,
@@ -163,17 +163,7 @@
    "active_count": 4,
    "coupon_count": 4,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "SpiderVenomous毒蜘蛛机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 4,
-   "active_count": 4,
-   "coupon_count": 4,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "咕嘎云机场",
@@ -183,17 +173,17 @@
    "active_count": 4,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
-   "provider": "Taffy塔菲云机场",
+   "provider": "SpiderVenomous毒蜘蛛机场",
    "region": "国内",
    "source_count": 1,
    "deal_count": 4,
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "98K机场",
@@ -203,37 +193,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "CyberGuard机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 3,
-   "active_count": 3,
-   "coupon_count": 3,
-   "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "JFCloud疾风云机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 3,
-   "active_count": 3,
-   "coupon_count": 3,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "YangFanCloud扬帆云机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 3,
-   "active_count": 3,
-   "coupon_count": 3,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "红杏云机场",
@@ -243,7 +203,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "肥猫云",
@@ -253,17 +213,27 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
-   "provider": "NianYun念云机场",
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 4,
+   "active_count": 2,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "CyberGuard机场",
    "region": "国内",
    "source_count": 1,
    "deal_count": 3,
    "active_count": 2,
    "coupon_count": 2,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "BigME.Pro大米机场",
@@ -273,17 +243,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "StepFly阶跃云机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 2,
-   "active_count": 2,
-   "coupon_count": 2,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "扬帆云",
@@ -293,7 +253,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "糖果云机场",
@@ -303,7 +263,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "DengTa灯塔加速器机场",
@@ -313,7 +273,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "GugaCloud咕嘎云(奈云)机场",
@@ -323,7 +283,17 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "StepFly阶跃云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "69Yun 69云机场",
@@ -333,7 +303,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "AckNetwork机场",
@@ -343,7 +313,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "ChuiXueCloud吹雪云机场",
@@ -353,7 +323,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "EdNovas云机场",
@@ -363,7 +333,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "Fastlink",
@@ -373,17 +343,17 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
-   "provider": "FlowerCloud花云机场",
+   "provider": "HengXiCloud恒汐云机场",
    "region": "国内",
    "source_count": 1,
    "deal_count": 1,
    "active_count": 1,
-   "coupon_count": 1,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T23:32:30+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "Hotspot Shield",
@@ -393,7 +363,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:29+00:00",
-   "last_seen": "2026-12-31T13:14:09+00:00"
+   "last_seen": "2026-12-31T23:32:34+00:00"
   },
   {
    "provider": "HuaHai花海云机场",
@@ -403,7 +373,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "KenDeJi肯の机机场",
@@ -413,7 +383,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "LiangXin良心云机场",
@@ -423,17 +393,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "Mitce机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 1,
-   "active_count": 1,
-   "coupon_count": 1,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "Murss穆尔斯机场",
@@ -443,7 +403,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "NIVA Network机场",
@@ -453,7 +413,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "NiceCloud耐思云机场",
@@ -463,7 +423,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "PrivadoVPN",
@@ -473,7 +433,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:08+00:00"
+   "last_seen": "2026-12-31T23:32:33+00:00"
   },
   {
    "provider": "Proton VPN",
@@ -483,7 +443,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:06+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "QiHao七号星球机场",
@@ -493,7 +453,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "TunnelBear",
@@ -503,7 +463,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:07+00:00"
+   "last_seen": "2026-12-31T23:32:33+00:00"
   },
   {
    "provider": "U1S1专线机场",
@@ -513,7 +473,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "WgetCloud机场",
@@ -523,7 +483,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "Windscribe",
@@ -533,7 +493,17 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:09+00:00"
+   "last_seen": "2026-12-31T23:32:34+00:00"
+  },
+  {
+   "provider": "XSUS十八线小机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T23:32:30+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "YiYun逸云机场",
@@ -543,7 +513,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "YifenCloud一分机场",
@@ -553,17 +523,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
-  },
-  {
-   "provider": "YtooVPN歪兔专线机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 1,
-   "active_count": 1,
-   "coupon_count": 1,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "ZoogVPN",
@@ -573,7 +533,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:07+00:00"
+   "last_seen": "2026-12-31T23:32:33+00:00"
   },
   {
    "provider": "hide.me",
@@ -583,7 +543,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:27+00:00",
-   "last_seen": "2026-12-31T13:14:07+00:00"
+   "last_seen": "2026-12-31T23:32:32+00:00"
   },
   {
    "provider": "ikuuu鸡场",
@@ -593,7 +553,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:06+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "peiqianjichang赔钱机场",
@@ -603,7 +563,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "一枝红杏加速器",
@@ -613,7 +573,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "乌龟加速机场",
@@ -623,7 +583,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "光年梯",
@@ -633,7 +593,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "唯兔云专线机场",
@@ -643,7 +603,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "喵喵网络",
@@ -653,7 +613,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "尔湾云机场",
@@ -663,7 +623,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "极速Cloud",
@@ -673,7 +633,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "熊猫cloud",
@@ -683,7 +643,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "疾风云机场",
@@ -693,7 +653,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "秒秒云",
@@ -703,7 +663,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "精靈學院机场",
@@ -713,7 +673,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "肯の机",
@@ -723,7 +683,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "蓝帆云机场",
@@ -733,7 +693,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "赔钱机场",
@@ -743,7 +703,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "锦云",
@@ -753,7 +713,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:31+00:00"
   },
   {
    "provider": "闪电猫机场",
@@ -763,7 +723,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "雪橇云机场",
@@ -773,7 +733,17 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "M78星云机场",
@@ -783,7 +753,27 @@
    "active_count": 0,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   },
   {
    "provider": "DoroCloud机场",
@@ -793,7 +783,37 @@
    "active_count": 0,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00"
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "FlowerCloud花云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "Mitce机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
+  },
+  {
+   "provider": "YtooVPN歪兔专线机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00"
   }
  ],
  "deals": [
@@ -817,8 +837,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -848,8 +868,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:06+00:00",
-   "last_checked": "2026-12-31T13:14:06+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -878,8 +898,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:06+00:00",
-   "last_checked": "2026-12-31T13:14:06+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -908,8 +928,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:27+00:00",
-   "last_seen": "2026-12-31T13:14:07+00:00",
-   "last_checked": "2026-12-31T13:14:07+00:00",
+   "last_seen": "2026-12-31T23:32:32+00:00",
+   "last_checked": "2026-12-31T23:32:32+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -938,8 +958,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:07+00:00",
-   "last_checked": "2026-12-31T13:14:07+00:00",
+   "last_seen": "2026-12-31T23:32:33+00:00",
+   "last_checked": "2026-12-31T23:32:33+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -968,8 +988,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:07+00:00",
-   "last_checked": "2026-12-31T13:14:07+00:00",
+   "last_seen": "2026-12-31T23:32:33+00:00",
+   "last_checked": "2026-12-31T23:32:33+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -998,8 +1018,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:08+00:00",
-   "last_checked": "2026-12-31T13:14:08+00:00",
+   "last_seen": "2026-12-31T23:32:33+00:00",
+   "last_checked": "2026-12-31T23:32:33+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1028,8 +1048,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T13:14:09+00:00",
-   "last_checked": "2026-12-31T13:14:09+00:00",
+   "last_seen": "2026-12-31T23:32:34+00:00",
+   "last_checked": "2026-12-31T23:32:34+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1058,8 +1078,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:29+00:00",
-   "last_seen": "2026-12-31T13:14:09+00:00",
-   "last_checked": "2026-12-31T13:14:09+00:00",
+   "last_seen": "2026-12-31T23:32:34+00:00",
+   "last_checked": "2026-12-31T23:32:34+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1088,8 +1108,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1118,8 +1138,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1148,8 +1168,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1178,8 +1198,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1208,8 +1228,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1238,8 +1258,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1268,463 +1288,13 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
      "detail": "来源：机场优惠码大全（GitHub jctz123）",
      "at": "2026-12-31T12:50:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a17fa6d02bec11d1",
-   "provider": "CyberGuard机场",
-   "region": "国内",
-   "title": "CyberGuard机场｜全场75折，12月福利活动 稳定机场（码：DEC2026R）",
-   "category": "优惠码/折扣",
-   "coupon_code": "DEC2026R",
-   "description": "全场75折，12月福利活动 稳定机场",
-   "evidence": "全场75折，12月福利活动 稳定机场",
-   "source_id": "jctz123-coupons",
-   "source_name": "机场优惠码大全（GitHub jctz123）",
-   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
-   "provider_url": "https://go2lk.pages.dev/a64sw2",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026年12月31日",
-   "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场优惠码大全（GitHub jctz123）",
-     "at": "2026-12-31T12:50:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a10f3cf89959b2bd",
-   "provider": "Taffy塔菲云机场",
-   "region": "国内",
-   "title": "Taffy塔菲云机场｜8.0折 全场套餐（码：taffy双蛋盛宴）",
-   "category": "优惠码/折扣",
-   "coupon_code": "taffy双蛋盛宴",
-   "description": "8.0折 全场套餐",
-   "evidence": "8.0折 全场套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/vanq02",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b3356f4f299876a8",
-   "provider": "Mitce机场",
-   "region": "国内",
-   "title": "Mitce机场｜8.0折 通用套餐（码：3YG2TU）",
-   "category": "优惠码/折扣",
-   "coupon_code": "3YG2TU",
-   "description": "8.0折 通用套餐",
-   "evidence": "8.0折 通用套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/mt01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "375e3757818b1c1e",
-   "provider": "SpiderVenomous毒蜘蛛机场",
-   "region": "国内",
-   "title": "SpiderVenomous毒蜘蛛机场｜9.0折 通用套餐（码：66F88）",
-   "category": "优惠码/折扣",
-   "coupon_code": "66F88",
-   "description": "9.0折 通用套餐",
-   "evidence": "9.0折 通用套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/yh04",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f0de09248fb23d67",
-   "provider": "StepFly阶跃云机场",
-   "region": "国内",
-   "title": "StepFly阶跃云机场｜7.0折 通用套餐（码：stepfly）",
-   "category": "优惠码/折扣",
-   "coupon_code": "stepfly",
-   "description": "7.0折 通用套餐",
-   "evidence": "7.0折 通用套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/sf01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1129f34e345104a3",
-   "provider": "JFCloud疾风云机场",
-   "region": "国内",
-   "title": "JFCloud疾风云机场｜9.0折 半年套餐（码：halfyear9）",
-   "category": "优惠码/折扣",
-   "coupon_code": "halfyear9",
-   "description": "9.0折 半年套餐",
-   "evidence": "9.0折 半年套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/jf01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b4204c3533da0b8f",
-   "provider": "JFCloud疾风云机场",
-   "region": "国内",
-   "title": "JFCloud疾风云机场｜6.9折 年付套餐（码：jf5169）",
-   "category": "优惠码/折扣",
-   "coupon_code": "jf5169",
-   "description": "6.9折 年付套餐",
-   "evidence": "6.9折 年付套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/jf01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8afdb3d08b01e53b",
-   "provider": "JFCloud疾风云机场",
-   "region": "国内",
-   "title": "JFCloud疾风云机场｜6.5折 两年套餐（码：jff5165）",
-   "category": "优惠码/折扣",
-   "coupon_code": "jff5165",
-   "description": "6.5折 两年套餐",
-   "evidence": "6.5折 两年套餐",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/jf01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "212111fe10f4582c",
-   "provider": "YangFanCloud扬帆云机场",
-   "region": "国内",
-   "title": "YangFanCloud扬帆云机场｜9.0折 半年付（码：halfyear9）",
-   "category": "优惠码/折扣",
-   "coupon_code": "halfyear9",
-   "description": "9.0折 半年付",
-   "evidence": "9.0折 半年付",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/yang01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "789b524ac24bcc07",
-   "provider": "YangFanCloud扬帆云机场",
-   "region": "国内",
-   "title": "YangFanCloud扬帆云机场｜6.9折 年付（码：yf5169）",
-   "category": "优惠码/折扣",
-   "coupon_code": "yf5169",
-   "description": "6.9折 年付",
-   "evidence": "6.9折 年付",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/yang01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "236ba148efedb7e4",
-   "provider": "YangFanCloud扬帆云机场",
-   "region": "国内",
-   "title": "YangFanCloud扬帆云机场｜6.5折 两年付（码：yf5165）",
-   "category": "优惠码/折扣",
-   "coupon_code": "yf5165",
-   "description": "6.5折 两年付",
-   "evidence": "6.5折 两年付",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/yang01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b4fd65850f7aa753",
-   "provider": "YtooVPN歪兔专线机场",
-   "region": "国内",
-   "title": "YtooVPN歪兔专线机场｜8.5折 全场套餐（Air / Team 除外）（码：AQV747）",
-   "category": "优惠码/折扣",
-   "coupon_code": "AQV747",
-   "description": "8.5折 全场套餐（Air / Team 除外）",
-   "evidence": "8.5折 全场套餐（Air / Team 除外）",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/yt01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d509741600516007",
-   "provider": "FlowerCloud花云机场",
-   "region": "国内",
-   "title": "FlowerCloud花云机场｜8.0折 全场套餐（Air、企业套餐除外）（码：M7VL8SAK5R）",
-   "category": "优惠码/折扣",
-   "coupon_code": "M7VL8SAK5R",
-   "description": "8.0折 全场套餐（Air、企业套餐除外）",
-   "evidence": "8.0折 全场套餐（Air、企业套餐除外）",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/fc01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2026-12-31",
-   "expiry_text": "2026-12-31（🟢 剩0天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c8ecf7a7a491e5d2",
-   "provider": "NianYun念云机场",
-   "region": "国内",
-   "title": "NianYun念云机场｜9.3折 一次性套餐（长情伴及专线，含重置流量）（码：Frost2027）",
-   "category": "优惠码/折扣",
-   "coupon_code": "Frost2027",
-   "description": "9.3折 一次性套餐（长情伴及专线，含重置流量）",
-   "evidence": "9.3折 一次性套餐（长情伴及专线，含重置流量）",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/xny01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2027-01-01",
-   "expiry_text": "2027-01-01（🟢 剩1天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "17fa5b7a110e10cd",
-   "provider": "NianYun念云机场",
-   "region": "国内",
-   "title": "NianYun念云机场｜8.5折 普通及专线周期套餐（月付、季付）（码：Snow2027）",
-   "category": "优惠码/折扣",
-   "coupon_code": "Snow2027",
-   "description": "8.5折 普通及专线周期套餐（月付、季付）",
-   "evidence": "8.5折 普通及专线周期套餐（月付、季付）",
-   "source_id": "vpspo-coupons",
-   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
-   "source_url": "https://github.com/tbnei/JiChangTuiJian",
-   "provider_url": "https://to.iix.im/xny01",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": "2027-01-01",
-   "expiry_text": "2027-01-01（🟢 剩1天）",
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
-     "at": "2026-12-31T12:50:26+00:00"
     }
    ]
   },
@@ -1746,10 +1316,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-01",
-   "expiry_text": "2027-01-01（🟢 剩1天）",
+   "expiry_text": "2027-01-01（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1776,10 +1346,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-01",
-   "expiry_text": "2027-01-01（🟢 剩1天）",
+   "expiry_text": "2027-01-01（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1806,10 +1376,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-02",
-   "expiry_text": "2027-01-02（🟢 剩2天）",
+   "expiry_text": "2027-01-02（🟢 剩1天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1836,10 +1406,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-02",
-   "expiry_text": "2027-01-02（🟢 剩2天）",
+   "expiry_text": "2027-01-02（🟢 剩1天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1868,8 +1438,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027年1月3日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1896,10 +1466,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1926,10 +1496,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1956,10 +1526,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1986,10 +1556,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2016,10 +1586,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2046,10 +1616,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2076,10 +1646,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2106,15 +1676,75 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-03",
-   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
      "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
      "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "239114ad4a730c40",
+   "provider": "HengXiCloud恒汐云机场",
+   "region": "国内",
+   "title": "HengXiCloud恒汐云机场｜8.8折 全场常规套餐",
+   "category": "优惠码/折扣",
+   "coupon_code": null,
+   "description": "8.8折 全场常规套餐",
+   "evidence": "8.8折 全场常规套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/hx01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
+   "first_seen": "2026-12-31T23:32:30+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "789e3502fe6d40d0",
+   "provider": "XSUS十八线小机场",
+   "region": "国内",
+   "title": "XSUS十八线小机场｜9.0折 新购、续费（不限时流量包和流量重置包除外）（码：XSUS0101）",
+   "category": "优惠码/折扣",
+   "coupon_code": "XSUS0101",
+   "description": "9.0折 新购、续费（不限时流量包和流量重置包除外）",
+   "evidence": "9.0折 新购、续费（不限时流量包和流量重置包除外）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xsus02",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩2天）",
+   "first_seen": "2026-12-31T23:32:30+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T23:32:30+00:00"
     }
    ]
   },
@@ -2136,10 +1766,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-04",
-   "expiry_text": "2027-01-04（🟢 剩4天）",
+   "expiry_text": "2027-01-04（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2168,8 +1798,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027年1月5日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2196,10 +1826,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-05",
-   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "expiry_text": "2027-01-05（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2226,10 +1856,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-05",
-   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "expiry_text": "2027-01-05（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2256,10 +1886,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-05",
-   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "expiry_text": "2027-01-05（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2286,10 +1916,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-05",
-   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "expiry_text": "2027-01-05（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2316,10 +1946,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-05",
-   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "expiry_text": "2027-01-05（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2346,10 +1976,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-05",
-   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "expiry_text": "2027-01-05（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2376,10 +2006,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-01-07",
-   "expiry_text": "2027-01-07（🟢 剩7天）",
+   "expiry_text": "2027-01-07（🟢 剩6天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2408,8 +2038,8 @@
    "expires_at": "2027-01-20",
    "expiry_text": "2027年1月20日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2438,8 +2068,8 @@
    "expires_at": "2027-01-20",
    "expiry_text": "2027年1月20日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2466,10 +2096,10 @@
    "status_note": null,
    "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
    "expires_at": "2027-02-28",
-   "expiry_text": "2027-02-28（🟢 剩59天）",
+   "expiry_text": "2027-02-28（🟢 剩58天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2498,8 +2128,8 @@
    "expires_at": "2027-03-10",
    "expiry_text": "2027年3月10日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2528,8 +2158,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2558,8 +2188,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2588,8 +2218,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2618,8 +2248,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2648,8 +2278,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2678,8 +2308,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2708,8 +2338,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2738,8 +2368,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2768,8 +2398,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2798,8 +2428,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2828,8 +2458,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2858,8 +2488,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2888,8 +2518,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2918,8 +2548,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2948,8 +2578,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2978,8 +2608,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3008,8 +2638,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3038,8 +2668,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3068,8 +2698,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3098,8 +2728,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3128,8 +2758,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3158,8 +2788,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3188,8 +2818,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3218,8 +2848,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3248,8 +2878,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3278,8 +2908,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3308,8 +2938,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3338,8 +2968,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3368,8 +2998,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3398,8 +3028,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3428,8 +3058,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3458,8 +3088,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3488,13 +3118,608 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:31+00:00",
+   "last_checked": "2026-12-31T23:32:31+00:00",
    "history": [
     {
      "event": "首次发现",
      "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
      "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a17fa6d02bec11d1",
+   "provider": "CyberGuard机场",
+   "region": "国内",
+   "title": "CyberGuard机场｜全场75折，12月福利活动 稳定机场（码：DEC2026R）",
+   "category": "优惠码/折扣",
+   "coupon_code": "DEC2026R",
+   "description": "全场75折，12月福利活动 稳定机场",
+   "evidence": "全场75折，12月福利活动 稳定机场",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/a64sw2",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026年12月31日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c8ecf7a7a491e5d2",
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "title": "NianYun念云机场｜9.3折 一次性套餐（长情伴及专线，含重置流量） 已过期（2027-01-01）（码：Frost2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Frost2027",
+   "description": "9.3折 一次性套餐（长情伴及专线，含重置流量） 已过期（2027-01-01）",
+   "evidence": "9.3折 一次性套餐（长情伴及专线，含重置流量） 已过期（2027-01-01）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xny01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "来源标注已过期",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-01",
+   "expiry_text": "已过期（2027-01-01）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（来源标注已过期）",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "17fa5b7a110e10cd",
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "title": "NianYun念云机场｜8.5折 普通及专线周期套餐（月付、季付） 已过期（2027-01-01）（码：Snow2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Snow2027",
+   "description": "8.5折 普通及专线周期套餐（月付、季付） 已过期（2027-01-01）",
+   "evidence": "8.5折 普通及专线周期套餐（月付、季付） 已过期（2027-01-01）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xny01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "来源标注已过期",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-01",
+   "expiry_text": "已过期（2027-01-01）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（来源标注已过期）",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a10f3cf89959b2bd",
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "title": "Taffy塔菲云机场｜8.0折 全场套餐 已过期（2026-12-31）（码：taffy双蛋盛宴）",
+   "category": "优惠码/折扣",
+   "coupon_code": "taffy双蛋盛宴",
+   "description": "8.0折 全场套餐 已过期（2026-12-31）",
+   "evidence": "8.0折 全场套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/vanq02",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3356f4f299876a8",
+   "provider": "Mitce机场",
+   "region": "国内",
+   "title": "Mitce机场｜8.0折 通用套餐 已过期（2026-12-31）（码：3YG2TU）",
+   "category": "优惠码/折扣",
+   "coupon_code": "3YG2TU",
+   "description": "8.0折 通用套餐 已过期（2026-12-31）",
+   "evidence": "8.0折 通用套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/mt01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "375e3757818b1c1e",
+   "provider": "SpiderVenomous毒蜘蛛机场",
+   "region": "国内",
+   "title": "SpiderVenomous毒蜘蛛机场｜9.0折 通用套餐 已过期（2026-12-31）（码：66F88）",
+   "category": "优惠码/折扣",
+   "coupon_code": "66F88",
+   "description": "9.0折 通用套餐 已过期（2026-12-31）",
+   "evidence": "9.0折 通用套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yh04",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f0de09248fb23d67",
+   "provider": "StepFly阶跃云机场",
+   "region": "国内",
+   "title": "StepFly阶跃云机场｜7.0折 通用套餐 已过期（2026-12-31）（码：stepfly）",
+   "category": "优惠码/折扣",
+   "coupon_code": "stepfly",
+   "description": "7.0折 通用套餐 已过期（2026-12-31）",
+   "evidence": "7.0折 通用套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/sf01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1129f34e345104a3",
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "title": "JFCloud疾风云机场｜9.0折 半年套餐 已过期（2026-12-31）（码：halfyear9）",
+   "category": "优惠码/折扣",
+   "coupon_code": "halfyear9",
+   "description": "9.0折 半年套餐 已过期（2026-12-31）",
+   "evidence": "9.0折 半年套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/jf01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4204c3533da0b8f",
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "title": "JFCloud疾风云机场｜6.9折 年付套餐 已过期（2026-12-31）（码：jf5169）",
+   "category": "优惠码/折扣",
+   "coupon_code": "jf5169",
+   "description": "6.9折 年付套餐 已过期（2026-12-31）",
+   "evidence": "6.9折 年付套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/jf01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8afdb3d08b01e53b",
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "title": "JFCloud疾风云机场｜6.5折 两年套餐 已过期（2026-12-31）（码：jff5165）",
+   "category": "优惠码/折扣",
+   "coupon_code": "jff5165",
+   "description": "6.5折 两年套餐 已过期（2026-12-31）",
+   "evidence": "6.5折 两年套餐 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/jf01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "212111fe10f4582c",
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "title": "YangFanCloud扬帆云机场｜9.0折 半年付 已过期（2026-12-31）（码：halfyear9）",
+   "category": "优惠码/折扣",
+   "coupon_code": "halfyear9",
+   "description": "9.0折 半年付 已过期（2026-12-31）",
+   "evidence": "9.0折 半年付 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yang01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "789b524ac24bcc07",
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "title": "YangFanCloud扬帆云机场｜6.9折 年付 已过期（2026-12-31）（码：yf5169）",
+   "category": "优惠码/折扣",
+   "coupon_code": "yf5169",
+   "description": "6.9折 年付 已过期（2026-12-31）",
+   "evidence": "6.9折 年付 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yang01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "236ba148efedb7e4",
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "title": "YangFanCloud扬帆云机场｜6.5折 两年付 已过期（2026-12-31）（码：yf5165）",
+   "category": "优惠码/折扣",
+   "coupon_code": "yf5165",
+   "description": "6.5折 两年付 已过期（2026-12-31）",
+   "evidence": "6.5折 两年付 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yang01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4fd65850f7aa753",
+   "provider": "YtooVPN歪兔专线机场",
+   "region": "国内",
+   "title": "YtooVPN歪兔专线机场｜8.5折 全场套餐（Air / Team 除外） 已过期（2026-12-31）（码：AQV747）",
+   "category": "优惠码/折扣",
+   "coupon_code": "AQV747",
+   "description": "8.5折 全场套餐（Air / Team 除外） 已过期（2026-12-31）",
+   "evidence": "8.5折 全场套餐（Air / Team 除外） 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yt01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d509741600516007",
+   "provider": "FlowerCloud花云机场",
+   "region": "国内",
+   "title": "FlowerCloud花云机场｜8.0折 全场套餐（Air、企业套餐除外） 已过期（2026-12-31）（码：M7VL8SAK5R）",
+   "category": "优惠码/折扣",
+   "coupon_code": "M7VL8SAK5R",
+   "description": "8.0折 全场套餐（Air、企业套餐除外） 已过期（2026-12-31）",
+   "evidence": "8.0折 全场套餐（Air、企业套餐除外） 已过期（2026-12-31）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/fc01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-31）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "已过期（2026-12-31）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    },
+    {
+     "event": "信息更新",
+     "detail": "来源页面的优惠描述有变化",
+     "at": "2026-12-31T23:32:30+00:00"
+    },
+    {
+     "event": "状态变更",
+     "detail": "待验证 → 已过期（已过有效期（2026-12-31））",
+     "at": "2026-12-31T23:32:30+00:00"
     }
    ]
   },
@@ -3518,8 +3743,8 @@
    "expires_at": "2026-12-30",
    "expiry_text": "已过期（2026-12-30）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3548,8 +3773,8 @@
    "expires_at": "2026-12-30",
    "expiry_text": "已过期（2026-12-30）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3578,8 +3803,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3608,8 +3833,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3638,8 +3863,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3668,8 +3893,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3698,8 +3923,8 @@
    "expires_at": "2026-12-25",
    "expiry_text": "已过期（2026-12-25）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3728,8 +3953,8 @@
    "expires_at": "2026-12-17",
    "expiry_text": "已过期（2026-12-17）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3758,8 +3983,8 @@
    "expires_at": "2026-12-17",
    "expiry_text": "已过期（2026-12-17）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3788,8 +4013,8 @@
    "expires_at": "2026-12-16",
    "expiry_text": "已过期（2026-12-16）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3818,8 +4043,8 @@
    "expires_at": "2026-12-16",
    "expiry_text": "已过期（2026-12-16）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3848,8 +4073,8 @@
    "expires_at": "2026-12-16",
    "expiry_text": "已过期（2026-12-16）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3878,8 +4103,8 @@
    "expires_at": "2026-11-28",
    "expiry_text": "已过期（2026-11-28）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T13:14:05+00:00",
-   "last_checked": "2026-12-31T13:14:05+00:00",
+   "last_seen": "2026-12-31T23:32:30+00:00",
+   "last_checked": "2026-12-31T23:32:30+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3890,17 +4115,17 @@
   }
  ],
  "last_run": {
-  "id": 2,
-  "started_at": "2026-12-31T13:14:05+00:00",
-  "finished_at": "2026-12-31T13:14:09+00:00",
+  "id": 3,
+  "started_at": "2026-12-31T23:32:30+00:00",
+  "finished_at": "2026-12-31T23:32:34+00:00",
   "ok": 1,
   "sources_total": 12,
   "sources_ok": 12,
   "sources_error": 0,
-  "deals_total": 114,
-  "deals_active": 101,
-  "deals_new": 0,
-  "marked_expired": 0,
+  "deals_total": 116,
+  "deals_active": 88,
+  "deals_new": 2,
+  "marked_expired": 15,
   "note": null
  }
 }
