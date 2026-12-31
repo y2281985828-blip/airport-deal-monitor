@@ -1,32 +1,34 @@
 {
- "generated_at": "2026-12-31T12:50:29+00:00",
- "generated_at_cst": "2026-12-31T20:50:29+08:00",
+ "generated_at": "2026-12-31T13:14:09+00:00",
+ "generated_at_cst": "2026-12-31T21:14:09+08:00",
  "schedule": {
   "cron": "17 */6 * * *",
   "cron_timezone": "UTC",
   "next_run_cst": "2027-01-01T02:17:00+08:00"
  },
  "stats": {
-  "providers": 69,
-  "providers_all": 71,
-  "deals_total": 114,
-  "deals_active": 101,
+  "providers": 62,
+  "providers_all": 64,
+  "deals_total": 103,
+  "deals_active": 90,
   "deals_expired": 13,
-  "free_trial": 12,
+  "free_trial": 1,
+  "free_trial_min_days": 7,
+  "free_trial_filtered_out": 11,
   "free_plan": 8,
   "newbie": 7,
   "coupon_category": 74,
   "limited": 0,
-  "coupon_codes": 78,
-  "coupon_codes_all": 91,
+  "coupon_codes": 77,
+  "coupon_codes_all": 90,
   "by_status": {
-   "待验证": 94,
+   "待验证": 83,
    "来源页面确认": 7,
    "结算页面确认": 0,
    "已过期": 13
   },
   "by_region": {
-   "国内": 94,
+   "国内": 83,
    "海外": 7
   }
  },
@@ -35,7 +37,7 @@
    "id": "hotspotshield-free",
    "name": "Hotspot Shield 官网",
    "url": "https://www.hotspotshield.com/free-vpn/",
-   "last_checked": "2026-12-31T12:50:29+00:00",
+   "last_checked": "2026-12-31T13:14:09+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -45,7 +47,7 @@
    "id": "privadovpn-free",
    "name": "PrivadoVPN 官网",
    "url": "https://privadovpn.com/",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T13:14:08+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -55,7 +57,7 @@
    "id": "protonvpn-free",
    "name": "Proton VPN 官网",
    "url": "https://protonvpn.com/free-vpn",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T13:14:06+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -65,7 +67,7 @@
    "id": "tunnelbear-free",
    "name": "TunnelBear 官网",
    "url": "https://www.tunnelbear.com/pricing",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T13:14:07+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -75,7 +77,7 @@
    "id": "vpspo-coupons",
    "name": "VPSPO 机场优惠码动态（GitHub tbnei）",
    "url": "https://raw.githubusercontent.com/tbnei/JiChangTuiJian/main/README.md",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 56,
@@ -85,7 +87,7 @@
    "id": "windscribe-free",
    "name": "Windscribe 官网",
    "url": "https://windscribe.com/features/free-vpn",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T13:14:09+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -95,7 +97,7 @@
    "id": "zoogvpn-free",
    "name": "ZoogVPN 官网",
    "url": "https://zoogvpn.com/free-vpn/",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T13:14:07+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -105,7 +107,7 @@
    "id": "hideme-free",
    "name": "hide.me 官网",
    "url": "https://hide.me/en/free-vpn",
-   "last_checked": "2026-12-31T12:50:27+00:00",
+   "last_checked": "2026-12-31T13:14:07+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -115,7 +117,7 @@
    "id": "vikutorika-airports",
    "name": "个人机场与订阅汇总（GitHub Vikutorika）",
    "url": "https://raw.githubusercontent.com/Vikutorika/Airports/master/README.md",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T13:14:06+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 1,
@@ -125,7 +127,7 @@
    "id": "zuimengyun-airports",
    "name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
    "url": "https://raw.githubusercontent.com/zuimengyun/pianyijichang/main/README.md",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 6,
@@ -135,7 +137,7 @@
    "id": "jctz123-coupons",
    "name": "机场优惠码大全（GitHub jctz123）",
    "url": "https://raw.githubusercontent.com/jctz123/jichangtizi-youhuima/main/README.md",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 33,
@@ -145,7 +147,7 @@
    "id": "everett-airports",
    "name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
    "url": "https://raw.githubusercontent.com/everett7623/airport-recommendations-2026/main/README.md",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "ok": true,
    "http_status": 200,
    "items_seen": 11,
@@ -161,7 +163,7 @@
    "active_count": 4,
    "coupon_count": 4,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "SpiderVenomous毒蜘蛛机场",
@@ -171,7 +173,7 @@
    "active_count": 4,
    "coupon_count": 4,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "咕嘎云机场",
@@ -181,7 +183,7 @@
    "active_count": 4,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "Taffy塔菲云机场",
@@ -191,7 +193,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "98K机场",
@@ -201,7 +203,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "CyberGuard机场",
@@ -211,7 +213,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "JFCloud疾风云机场",
@@ -221,7 +223,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "YangFanCloud扬帆云机场",
@@ -231,7 +233,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "红杏云机场",
@@ -241,17 +243,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
-  },
-  {
-   "provider": "网际快车",
-   "region": "国内",
-   "source_count": 2,
-   "deal_count": 3,
-   "active_count": 3,
-   "coupon_count": 1,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "肥猫云",
@@ -261,7 +253,7 @@
    "active_count": 3,
    "coupon_count": 3,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "NianYun念云机场",
@@ -271,7 +263,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "BigME.Pro大米机场",
@@ -281,7 +273,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "StepFly阶跃云机场",
@@ -291,17 +283,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
-  },
-  {
-   "provider": "喵喵网络",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 2,
-   "active_count": 2,
-   "coupon_count": 1,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "扬帆云",
@@ -311,17 +293,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
-  },
-  {
-   "provider": "熊猫cloud",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 2,
-   "active_count": 2,
-   "coupon_count": 1,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "糖果云机场",
@@ -331,7 +303,7 @@
    "active_count": 2,
    "coupon_count": 2,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "DengTa灯塔加速器机场",
@@ -341,7 +313,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "GugaCloud咕嘎云(奈云)机场",
@@ -351,7 +323,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "69Yun 69云机场",
@@ -361,7 +333,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "AckNetwork机场",
@@ -371,7 +343,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "ChuiXueCloud吹雪云机场",
@@ -381,7 +353,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "EdNovas云机场",
@@ -391,7 +363,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "Fastlink",
@@ -401,7 +373,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "FlowerCloud花云机场",
@@ -411,7 +383,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "Hotspot Shield",
@@ -421,7 +393,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:29+00:00",
-   "last_seen": "2026-12-31T12:50:29+00:00"
+   "last_seen": "2026-12-31T13:14:09+00:00"
   },
   {
    "provider": "HuaHai花海云机场",
@@ -431,7 +403,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "KenDeJi肯の机机场",
@@ -441,7 +413,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "LiangXin良心云机场",
@@ -451,7 +423,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "Mitce机场",
@@ -461,7 +433,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "Murss穆尔斯机场",
@@ -471,7 +443,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "NIVA Network机场",
@@ -481,7 +453,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "NiceCloud耐思云机场",
@@ -491,17 +463,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
-  },
-  {
-   "provider": "Phantom",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 1,
-   "active_count": 1,
-   "coupon_count": 0,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "PrivadoVPN",
@@ -511,7 +473,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00"
+   "last_seen": "2026-12-31T13:14:08+00:00"
   },
   {
    "provider": "Proton VPN",
@@ -521,7 +483,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:06+00:00"
   },
   {
    "provider": "QiHao七号星球机场",
@@ -531,7 +493,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "TunnelBear",
@@ -541,7 +503,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00"
+   "last_seen": "2026-12-31T13:14:07+00:00"
   },
   {
    "provider": "U1S1专线机场",
@@ -551,7 +513,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "WgetCloud机场",
@@ -561,7 +523,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "Windscribe",
@@ -571,7 +533,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00"
+   "last_seen": "2026-12-31T13:14:09+00:00"
   },
   {
    "provider": "YiYun逸云机场",
@@ -581,7 +543,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "YifenCloud一分机场",
@@ -591,7 +553,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "YtooVPN歪兔专线机场",
@@ -601,7 +563,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "ZoogVPN",
@@ -611,7 +573,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00"
+   "last_seen": "2026-12-31T13:14:07+00:00"
   },
   {
    "provider": "hide.me",
@@ -621,7 +583,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:27+00:00",
-   "last_seen": "2026-12-31T12:50:27+00:00"
+   "last_seen": "2026-12-31T13:14:07+00:00"
   },
   {
    "provider": "ikuuu鸡场",
@@ -631,7 +593,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:06+00:00"
   },
   {
    "provider": "peiqianjichang赔钱机场",
@@ -641,17 +603,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
-  },
-  {
-   "provider": "runway 云",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 1,
-   "active_count": 1,
-   "coupon_count": 0,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "一枝红杏加速器",
@@ -661,7 +613,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "乌龟加速机场",
@@ -671,7 +623,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "光年梯",
@@ -681,7 +633,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "唯兔云专线机场",
@@ -691,17 +643,17 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
-   "provider": "宝贝云",
+   "provider": "喵喵网络",
    "region": "国内",
    "source_count": 1,
    "deal_count": 1,
    "active_count": 1,
-   "coupon_count": 0,
+   "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "尔湾云机场",
@@ -711,7 +663,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "极速Cloud",
@@ -721,17 +673,17 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
-   "provider": "狗狗加速机场",
+   "provider": "熊猫cloud",
    "region": "国内",
    "source_count": 1,
    "deal_count": 1,
    "active_count": 1,
-   "coupon_count": 0,
-   "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "疾风云机场",
@@ -741,17 +693,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
-  },
-  {
-   "provider": "百变小樱机场",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 1,
-   "active_count": 1,
-   "coupon_count": 0,
-   "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "秒秒云",
@@ -761,7 +703,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "精靈學院机场",
@@ -771,7 +713,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "肯の机",
@@ -781,7 +723,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "蓝帆云机场",
@@ -791,7 +733,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "赔钱机场",
@@ -801,17 +743,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
-  },
-  {
-   "provider": "迅连",
-   "region": "国内",
-   "source_count": 1,
-   "deal_count": 1,
-   "active_count": 1,
-   "coupon_count": 0,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "锦云",
@@ -821,7 +753,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "闪电猫机场",
@@ -831,7 +763,7 @@
    "active_count": 1,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "雪橇云机场",
@@ -841,7 +773,7 @@
    "active_count": 1,
    "coupon_count": 1,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "M78星云机场",
@@ -851,7 +783,7 @@
    "active_count": 0,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   },
   {
    "provider": "DoroCloud机场",
@@ -861,7 +793,7 @@
    "active_count": 0,
    "coupon_count": 0,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00"
+   "last_seen": "2026-12-31T13:14:05+00:00"
   }
  ],
  "deals": [
@@ -885,345 +817,16 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
      "detail": "来源：机场优惠码大全（GitHub jctz123）",
      "at": "2026-12-31T12:50:25+00:00"
     }
-   ]
-  },
-  {
-   "id": "31e1b91adb9a6d9f",
-   "provider": "狗狗加速机场",
-   "region": "国内",
-   "title": "狗狗加速机场｜3天，每天1GB的试用",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "3天，每天1GB的试用",
-   "evidence": "3天，每天1GB的试用",
-   "source_id": "jctz123-coupons",
-   "source_name": "机场优惠码大全（GitHub jctz123）",
-   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
-   "provider_url": "https://go2lk.pages.dev/dq27tj",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场优惠码大全（GitHub jctz123）",
-     "at": "2026-12-31T12:50:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "335b35d3f4f7fcaa",
-   "provider": "百变小樱机场",
-   "region": "国内",
-   "title": "百变小樱机场｜24小时试用5GB",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "24小时试用5GB",
-   "evidence": "24小时试用5GB",
-   "source_id": "jctz123-coupons",
-   "source_name": "机场优惠码大全（GitHub jctz123）",
-   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
-   "provider_url": "https://go2lk.pages.dev/qcwdff",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场优惠码大全（GitHub jctz123）",
-     "at": "2026-12-31T12:50:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7fd4fa81224caadc",
-   "provider": "网际快车",
-   "region": "国内",
-   "title": "网际快车｜价格：免费试用，¥6.8/20GB起",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "价格：免费试用，¥6.8/20GB起",
-   "evidence": "价格：免费试用，¥6.8/20GB起",
-   "source_id": "everett-airports",
-   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
-   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
-   "provider_url": "https://go.uukk.de/wjkc",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "55b42c207bca06bf",
-   "provider": "网际快车",
-   "region": "国内",
-   "title": "网际快车｜vpsknow（3小时/5GB）",
-   "category": "免费试用",
-   "coupon_code": "vpsknow",
-   "description": "试用券: vpsknow（3小时/5GB）",
-   "evidence": "试用券: vpsknow（3小时/5GB）",
-   "source_id": "everett-airports",
-   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
-   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
-   "provider_url": "https://go.uukk.de/wjkc",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ed5a409bfbe7a7aa",
-   "provider": "喵喵网络",
-   "region": "国内",
-   "title": "喵喵网络｜价格：免费试用，¥8/月起（季9折/半年买5送1/年买9送3）",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "价格：免费试用，¥8/月起（季9折/半年买5送1/年买9送3）",
-   "evidence": "价格：免费试用，¥8/月起（季9折/半年买5送1/年买9送3）",
-   "source_id": "everett-airports",
-   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
-   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
-   "provider_url": "https://go.uukk.de/vpnmiao",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ebd5204e1ad985b2",
-   "provider": "熊猫cloud",
-   "region": "国内",
-   "title": "熊猫cloud｜价格：¥8试用；¥7/月50GB",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "价格：¥8试用；¥7/月50GB",
-   "evidence": "价格：¥8试用；¥7/月50GB",
-   "source_id": "everett-airports",
-   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
-   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
-   "provider_url": "https://go.uukk.de/cly",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b88eaab9b6319e42",
-   "provider": "Phantom",
-   "region": "国内",
-   "title": "Phantom｜注册送 1 天 5GB，NanoCloud 同样支持。",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "注册送 1 天 5GB，NanoCloud 同样支持。",
-   "evidence": "注册送 1 天 5GB，NanoCloud 同样支持。",
-   "source_id": "zuimengyun-airports",
-   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
-   "source_url": "https://github.com/zuimengyun/pianyijichang",
-   "provider_url": "https://pin.dianping.men/auth/register?code=V1TksbQ0",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d014e98aea0ed073",
-   "provider": "宝贝云",
-   "region": "国内",
-   "title": "宝贝云｜注册送 10GB（24 小时）。",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "注册送 10GB（24 小时）。",
-   "evidence": "注册送 10GB（24 小时）。",
-   "source_id": "zuimengyun-airports",
-   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
-   "source_url": "https://github.com/zuimengyun/pianyijichang",
-   "provider_url": "https://web1.bby011.com/#/register?code=hS7GuU36",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8bba1cc2e594c76c",
-   "provider": "runway 云",
-   "region": "国内",
-   "title": "runway 云｜注册送 6GB（24 小时），速度表现不错。目前试用暂停",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "注册送 6GB（24 小时），速度表现不错。目前试用暂停",
-   "evidence": "注册送 6GB（24 小时），速度表现不错。目前试用暂停",
-   "source_id": "zuimengyun-airports",
-   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
-   "source_url": "https://github.com/zuimengyun/pianyijichang",
-   "provider_url": "https://ydzzyujrrv.runwayhz.com/#/register?code=wK8qAeCM",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fcf14dd8e8218c5f",
-   "provider": "网际快车",
-   "region": "国内",
-   "title": "网际快车｜注册送 5GB，官方标注 24 小时，通常几小时即可体验。",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "注册送 5GB，官方标注 24 小时，通常几小时即可体验。",
-   "evidence": "注册送 5GB，官方标注 24 小时，通常几小时即可体验。",
-   "source_id": "zuimengyun-airports",
-   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
-   "source_url": "https://github.com/zuimengyun/pianyijichang",
-   "provider_url": "https://d5.xn--66tw07h.com/?c=UEXRNB",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "00e4983f73b6f70f",
-   "provider": "迅连",
-   "region": "国内",
-   "title": "迅连｜注册送 10GB（1 天有效）。",
-   "category": "免费试用",
-   "coupon_code": null,
-   "description": "注册送 10GB（1 天有效）。",
-   "evidence": "注册送 10GB（1 天有效）。",
-   "source_id": "zuimengyun-airports",
-   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
-   "source_url": "https://github.com/zuimengyun/pianyijichang",
-   "provider_url": "https://github.com/jichang2026/xunlianjichang-vpn",
-   "trust_level": "third_party",
-   "status": "待验证",
-   "status_note": null,
-   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
-   "expires_at": null,
-   "expiry_text": null,
-   "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
-   "history": [
-    {
-     "event": "首次发现",
-     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
-     "at": "2026-12-31T12:50:26+00:00"
-    }
-   ]
+   ],
+   "trial_days": 7.0
   },
   {
    "id": "f9d828a6afe15355",
@@ -1245,8 +848,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:06+00:00",
+   "last_checked": "2026-12-31T13:14:06+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1275,8 +878,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:06+00:00",
+   "last_checked": "2026-12-31T13:14:06+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1305,8 +908,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:27+00:00",
-   "last_seen": "2026-12-31T12:50:27+00:00",
-   "last_checked": "2026-12-31T12:50:27+00:00",
+   "last_seen": "2026-12-31T13:14:07+00:00",
+   "last_checked": "2026-12-31T13:14:07+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1335,8 +938,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T13:14:07+00:00",
+   "last_checked": "2026-12-31T13:14:07+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1365,8 +968,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T13:14:07+00:00",
+   "last_checked": "2026-12-31T13:14:07+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1395,8 +998,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T13:14:08+00:00",
+   "last_checked": "2026-12-31T13:14:08+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1425,8 +1028,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:28+00:00",
-   "last_seen": "2026-12-31T12:50:28+00:00",
-   "last_checked": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T13:14:09+00:00",
+   "last_checked": "2026-12-31T13:14:09+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1455,8 +1058,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:29+00:00",
-   "last_seen": "2026-12-31T12:50:29+00:00",
-   "last_checked": "2026-12-31T12:50:29+00:00",
+   "last_seen": "2026-12-31T13:14:09+00:00",
+   "last_checked": "2026-12-31T13:14:09+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1485,8 +1088,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1515,8 +1118,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1545,8 +1148,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1575,8 +1178,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1605,8 +1208,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1635,8 +1238,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1665,8 +1268,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1695,8 +1298,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026年12月31日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1725,8 +1328,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1755,8 +1358,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1785,8 +1388,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1815,8 +1418,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1845,8 +1448,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1875,8 +1478,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1905,8 +1508,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1935,8 +1538,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1965,8 +1568,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -1995,8 +1598,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2025,8 +1628,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2055,8 +1658,8 @@
    "expires_at": "2026-12-31",
    "expiry_text": "2026-12-31（🟢 剩0天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2085,8 +1688,8 @@
    "expires_at": "2027-01-01",
    "expiry_text": "2027-01-01（🟢 剩1天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2115,8 +1718,8 @@
    "expires_at": "2027-01-01",
    "expiry_text": "2027-01-01（🟢 剩1天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2145,8 +1748,8 @@
    "expires_at": "2027-01-01",
    "expiry_text": "2027-01-01（🟢 剩1天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2175,8 +1778,8 @@
    "expires_at": "2027-01-01",
    "expiry_text": "2027-01-01（🟢 剩1天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2205,8 +1808,8 @@
    "expires_at": "2027-01-02",
    "expiry_text": "2027-01-02（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2235,8 +1838,8 @@
    "expires_at": "2027-01-02",
    "expiry_text": "2027-01-02（🟢 剩2天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2265,8 +1868,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027年1月3日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2295,8 +1898,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2325,8 +1928,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2355,8 +1958,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2385,8 +1988,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2415,8 +2018,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2445,8 +2048,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2475,8 +2078,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2505,8 +2108,8 @@
    "expires_at": "2027-01-03",
    "expiry_text": "2027-01-03（🟢 剩3天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2535,8 +2138,8 @@
    "expires_at": "2027-01-04",
    "expiry_text": "2027-01-04（🟢 剩4天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2565,8 +2168,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027年1月5日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2595,8 +2198,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027-01-05（🟢 剩5天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2625,8 +2228,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027-01-05（🟢 剩5天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2655,8 +2258,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027-01-05（🟢 剩5天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2685,8 +2288,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027-01-05（🟢 剩5天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2715,8 +2318,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027-01-05（🟢 剩5天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2745,8 +2348,8 @@
    "expires_at": "2027-01-05",
    "expiry_text": "2027-01-05（🟢 剩5天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2775,8 +2378,8 @@
    "expires_at": "2027-01-07",
    "expiry_text": "2027-01-07（🟢 剩7天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2805,8 +2408,8 @@
    "expires_at": "2027-01-20",
    "expiry_text": "2027年1月20日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2835,8 +2438,8 @@
    "expires_at": "2027-01-20",
    "expiry_text": "2027年1月20日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2865,8 +2468,8 @@
    "expires_at": "2027-02-28",
    "expiry_text": "2027-02-28（🟢 剩59天）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2895,8 +2498,8 @@
    "expires_at": "2027-03-10",
    "expiry_text": "2027年3月10日",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2925,8 +2528,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2955,8 +2558,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -2985,8 +2588,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3015,8 +2618,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3045,8 +2648,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3075,8 +2678,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3105,8 +2708,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3135,8 +2738,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3165,8 +2768,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3195,8 +2798,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3225,8 +2828,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3255,8 +2858,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3285,8 +2888,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3315,8 +2918,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3345,8 +2948,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3375,8 +2978,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3405,8 +3008,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:25+00:00",
-   "last_seen": "2026-12-31T12:50:25+00:00",
-   "last_checked": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3435,8 +3038,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3465,8 +3068,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3495,8 +3098,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3525,8 +3128,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3555,8 +3158,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3585,8 +3188,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3615,8 +3218,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3645,8 +3248,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3675,8 +3278,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3705,8 +3308,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3735,8 +3338,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3765,8 +3368,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3795,8 +3398,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3825,8 +3428,8 @@
    "expires_at": null,
    "expiry_text": "长期有效",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3855,8 +3458,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3885,8 +3488,8 @@
    "expires_at": null,
    "expiry_text": null,
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3915,8 +3518,8 @@
    "expires_at": "2026-12-30",
    "expiry_text": "已过期（2026-12-30）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3945,8 +3548,8 @@
    "expires_at": "2026-12-30",
    "expiry_text": "已过期（2026-12-30）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -3975,8 +3578,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4005,8 +3608,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4035,8 +3638,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4065,8 +3668,8 @@
    "expires_at": "2026-12-12",
    "expiry_text": "已过期（2026-12-12）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4095,8 +3698,8 @@
    "expires_at": "2026-12-25",
    "expiry_text": "已过期（2026-12-25）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4125,8 +3728,8 @@
    "expires_at": "2026-12-17",
    "expiry_text": "已过期（2026-12-17）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4155,8 +3758,8 @@
    "expires_at": "2026-12-17",
    "expiry_text": "已过期（2026-12-17）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4185,8 +3788,8 @@
    "expires_at": "2026-12-16",
    "expiry_text": "已过期（2026-12-16）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4215,8 +3818,8 @@
    "expires_at": "2026-12-16",
    "expiry_text": "已过期（2026-12-16）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4245,8 +3848,8 @@
    "expires_at": "2026-12-16",
    "expiry_text": "已过期（2026-12-16）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4275,8 +3878,8 @@
    "expires_at": "2026-11-28",
    "expiry_text": "已过期（2026-11-28）",
    "first_seen": "2026-12-31T12:50:26+00:00",
-   "last_seen": "2026-12-31T12:50:26+00:00",
-   "last_checked": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T13:14:05+00:00",
+   "last_checked": "2026-12-31T13:14:05+00:00",
    "history": [
     {
      "event": "首次发现",
@@ -4287,16 +3890,16 @@
   }
  ],
  "last_run": {
-  "id": 1,
-  "started_at": "2026-12-31T12:50:25+00:00",
-  "finished_at": "2026-12-31T12:50:29+00:00",
+  "id": 2,
+  "started_at": "2026-12-31T13:14:05+00:00",
+  "finished_at": "2026-12-31T13:14:09+00:00",
   "ok": 1,
   "sources_total": 12,
   "sources_ok": 12,
   "sources_error": 0,
   "deals_total": 114,
   "deals_active": 101,
-  "deals_new": 114,
+  "deals_new": 0,
   "marked_expired": 0,
   "note": null
  }
