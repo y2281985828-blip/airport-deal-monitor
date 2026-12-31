@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "note": "海外 VPN 服务商官网公开的免费方案/优惠。每条优惠都会在每次运行时重新抓取 url，并用 verify_any 中的任一原文短语核验；页面能访问且命中 → 「来源页面确认」，未命中 → 「待验证」并提示复核，连续 2 次未命中 → 「已过期」。仅在 2026-12-31 人工核对过官网原文后才收录。",
+  "offers": [
+    {
+      "id": "protonvpn-free",
+      "provider": "Proton VPN",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "Proton VPN Free 免费套餐（不限流量）",
+      "description": "免费套餐：不限流量、不限速、无广告、无日志，官方称永久免费；免费版限 1 台设备。",
+      "url": "https://protonvpn.com/free-vpn",
+      "verify_any": ["Unlimited and free forever", "no data or time limits", "free forever"],
+      "enabled": true
+    },
+    {
+      "id": "hideme-free",
+      "provider": "hide.me",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "hide.me Free 免费套餐（终身免费）",
+      "description": "免费套餐：终身免费（非试用），无需注册；免费版可选 8 个服务器位置、同时连接 1 台设备，官方页面称不限制流量。",
+      "url": "https://hide.me/en/free-vpn",
+      "verify_any": ["Lifetime free VPN, not a trial", "Free forever if you stay on a free plan", "free forever"],
+      "enabled": true
+    },
+    {
+      "id": "tunnelbear-free",
+      "provider": "TunnelBear",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "TunnelBear Free 免费套餐（每月 2GB）",
+      "description": "免费套餐：每月 2GB 免费流量，无需付费即可使用。",
+      "url": "https://www.tunnelbear.com/pricing",
+      "verify_any": ["2GB of secure browsing"],
+      "enabled": true
+    },
+    {
+      "id": "zoogvpn-free",
+      "provider": "ZoogVPN",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "ZoogVPN Free 免费套餐（每月 10GB）",
+      "description": "免费套餐：每月 10GB 免费流量，5 个免费节点（美国、英国、荷兰、德国、新加坡），无需信用卡，同时连接 1 台设备。",
+      "url": "https://zoogvpn.com/free-vpn/",
+      "verify_any": ["10GB of free data every month", "10GB every month", "10 GB"],
+      "enabled": true
+    },
+    {
+      "id": "privadovpn-free",
+      "provider": "PrivadoVPN",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "PrivadoVPN Free 免费套餐（每月 10GB）",
+      "description": "免费套餐：每月 10GB 免费流量，13 个服务器位置，无需信用卡。",
+      "url": "https://privadovpn.com/",
+      "verify_any": ["10GB of data per month", "Free Plan Available"],
+      "enabled": true
+    },
+    {
+      "id": "windscribe-free",
+      "provider": "Windscribe",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "Windscribe Free 免费套餐（每月 10GB）",
+      "description": "免费套餐：绑定邮箱后每月 10GB（不填邮箱 2GB），10 个国家节点，账号内不限设备数，无需信用卡。",
+      "url": "https://windscribe.com/features/free-vpn",
+      "verify_any": ["10 GB a month", "10 GB/mo", "10GB a month"],
+      "enabled": true
+    },
+    {
+      "id": "hotspotshield-free",
+      "provider": "Hotspot Shield",
+      "region": "海外",
+      "category": "免费套餐",
+      "title": "Hotspot Shield Free 免费套餐（无广告）",
+      "description": "免费套餐：无广告、官方页面标注不限带宽，同时连接 1 台设备，无需信用卡。",
+      "url": "https://www.hotspotshield.com/free-vpn/",
+      "verify_any": ["Totally free, with no credit card required", "Connect 1 device", "Free VPN Download"],
+      "enabled": true
+    }
+  ]
+}

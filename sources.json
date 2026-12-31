@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "note": "公开数据源配置。kind 支持 markdown / rss / html；trust=third_party 表示第三方公开汇总（发现结果标记为「待验证」）。官方优惠请配置在 official_offers.json。",
+  "sources": [
+    {
+      "id": "jctz123-coupons",
+      "name": "机场优惠码大全（GitHub jctz123）",
+      "homepage": "https://github.com/jctz123/jichangtizi-youhuima",
+      "url": "https://raw.githubusercontent.com/jctz123/jichangtizi-youhuima/main/README.md",
+      "kind": "markdown",
+      "region": "国内",
+      "trust": "third_party",
+      "enabled": true
+    },
+    {
+      "id": "vpspo-coupons",
+      "name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+      "homepage": "https://github.com/tbnei/JiChangTuiJian",
+      "url": "https://raw.githubusercontent.com/tbnei/JiChangTuiJian/main/README.md",
+      "kind": "markdown",
+      "region": "国内",
+      "trust": "third_party",
+      "include_headers_all": ["更新日期", "优惠码"],
+      "enabled": true
+    },
+    {
+      "id": "everett-airports",
+      "name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+      "homepage": "https://github.com/everett7623/airport-recommendations-2026",
+      "url": "https://raw.githubusercontent.com/everett7623/airport-recommendations-2026/main/README.md",
+      "kind": "markdown",
+      "region": "国内",
+      "trust": "third_party",
+      "include_headers": ["参数"],
+      "enabled": true
+    },
+    {
+      "id": "zuimengyun-airports",
+      "name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+      "homepage": "https://github.com/zuimengyun/pianyijichang",
+      "url": "https://raw.githubusercontent.com/zuimengyun/pianyijichang/main/README.md",
+      "kind": "markdown",
+      "region": "国内",
+      "trust": "third_party",
+      "enabled": true
+    },
+    {
+      "id": "vikutorika-airports",
+      "name": "个人机场与订阅汇总（GitHub Vikutorika）",
+      "homepage": "https://github.com/Vikutorika/Airports",
+      "url": "https://raw.githubusercontent.com/Vikutorika/Airports/master/README.md",
+      "kind": "markdown",
+      "region": "国内",
+      "trust": "third_party",
+      "parse_prose": true,
+      "enabled": true
+    }
+  ]
+}
