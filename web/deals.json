@@ -1,0 +1,4303 @@
+{
+ "generated_at": "2026-12-31T12:50:29+00:00",
+ "generated_at_cst": "2026-12-31T20:50:29+08:00",
+ "schedule": {
+  "cron": "17 */6 * * *",
+  "cron_timezone": "UTC",
+  "next_run_cst": "2027-01-01T02:17:00+08:00"
+ },
+ "stats": {
+  "providers": 69,
+  "providers_all": 71,
+  "deals_total": 114,
+  "deals_active": 101,
+  "deals_expired": 13,
+  "free_trial": 12,
+  "free_plan": 8,
+  "newbie": 7,
+  "coupon_category": 74,
+  "limited": 0,
+  "coupon_codes": 78,
+  "coupon_codes_all": 91,
+  "by_status": {
+   "待验证": 94,
+   "来源页面确认": 7,
+   "结算页面确认": 0,
+   "已过期": 13
+  },
+  "by_region": {
+   "国内": 94,
+   "海外": 7
+  }
+ },
+ "sources": [
+  {
+   "id": "hotspotshield-free",
+   "name": "Hotspot Shield 官网",
+   "url": "https://www.hotspotshield.com/free-vpn/",
+   "last_checked": "2026-12-31T12:50:29+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "privadovpn-free",
+   "name": "PrivadoVPN 官网",
+   "url": "https://privadovpn.com/",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "protonvpn-free",
+   "name": "Proton VPN 官网",
+   "url": "https://protonvpn.com/free-vpn",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "tunnelbear-free",
+   "name": "TunnelBear 官网",
+   "url": "https://www.tunnelbear.com/pricing",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "vpspo-coupons",
+   "name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "url": "https://raw.githubusercontent.com/tbnei/JiChangTuiJian/main/README.md",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 56,
+   "error": null
+  },
+  {
+   "id": "windscribe-free",
+   "name": "Windscribe 官网",
+   "url": "https://windscribe.com/features/free-vpn",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "zoogvpn-free",
+   "name": "ZoogVPN 官网",
+   "url": "https://zoogvpn.com/free-vpn/",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "hideme-free",
+   "name": "hide.me 官网",
+   "url": "https://hide.me/en/free-vpn",
+   "last_checked": "2026-12-31T12:50:27+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "vikutorika-airports",
+   "name": "个人机场与订阅汇总（GitHub Vikutorika）",
+   "url": "https://raw.githubusercontent.com/Vikutorika/Airports/master/README.md",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 1,
+   "error": null
+  },
+  {
+   "id": "zuimengyun-airports",
+   "name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "url": "https://raw.githubusercontent.com/zuimengyun/pianyijichang/main/README.md",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 6,
+   "error": null
+  },
+  {
+   "id": "jctz123-coupons",
+   "name": "机场优惠码大全（GitHub jctz123）",
+   "url": "https://raw.githubusercontent.com/jctz123/jichangtizi-youhuima/main/README.md",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 33,
+   "error": null
+  },
+  {
+   "id": "everett-airports",
+   "name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "url": "https://raw.githubusercontent.com/everett7623/airport-recommendations-2026/main/README.md",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "ok": true,
+   "http_status": 200,
+   "items_seen": 11,
+   "error": null
+  }
+ ],
+ "providers": [
+  {
+   "provider": "LanYun博纳斯蓝云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 4,
+   "active_count": 4,
+   "coupon_count": 4,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "SpiderVenomous毒蜘蛛机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 4,
+   "active_count": 4,
+   "coupon_count": 4,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "咕嘎云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 4,
+   "active_count": 4,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 4,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "98K机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "CyberGuard机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "红杏云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "网际快车",
+   "region": "国内",
+   "source_count": 2,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "肥猫云",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 3,
+   "coupon_count": 3,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 2,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "BigME.Pro大米机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 2,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "StepFly阶跃云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 2,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "喵喵网络",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 2,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "扬帆云",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 2,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "熊猫cloud",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 2,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "糖果云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 2,
+   "coupon_count": 2,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "DengTa灯塔加速器机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 5,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "GugaCloud咕嘎云(奈云)机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "69Yun 69云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "AckNetwork机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "ChuiXueCloud吹雪云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "EdNovas云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "Fastlink",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "FlowerCloud花云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "Hotspot Shield",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:29+00:00",
+   "last_seen": "2026-12-31T12:50:29+00:00"
+  },
+  {
+   "provider": "HuaHai花海云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "KenDeJi肯の机机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "LiangXin良心云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "Mitce机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "Murss穆尔斯机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "NIVA Network机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "NiceCloud耐思云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "Phantom",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "PrivadoVPN",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00"
+  },
+  {
+   "provider": "Proton VPN",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "QiHao七号星球机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "TunnelBear",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00"
+  },
+  {
+   "provider": "U1S1专线机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "WgetCloud机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "Windscribe",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00"
+  },
+  {
+   "provider": "YiYun逸云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "YifenCloud一分机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "YtooVPN歪兔专线机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "ZoogVPN",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00"
+  },
+  {
+   "provider": "hide.me",
+   "region": "海外",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:27+00:00",
+   "last_seen": "2026-12-31T12:50:27+00:00"
+  },
+  {
+   "provider": "ikuuu鸡场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "peiqianjichang赔钱机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "runway 云",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "一枝红杏加速器",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "乌龟加速机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "光年梯",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "唯兔云专线机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "宝贝云",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "尔湾云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "极速Cloud",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "狗狗加速机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "疾风云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "百变小樱机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "秒秒云",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "精靈學院机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "肯の机",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "蓝帆云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "赔钱机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "迅连",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "锦云",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "闪电猫机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "雪橇云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 1,
+   "active_count": 1,
+   "coupon_count": 1,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00"
+  },
+  {
+   "provider": "M78星云机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 3,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  },
+  {
+   "provider": "DoroCloud机场",
+   "region": "国内",
+   "source_count": 1,
+   "deal_count": 2,
+   "active_count": 0,
+   "coupon_count": 0,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00"
+  }
+ ],
+ "deals": [
+  {
+   "id": "63bf571159a4f444",
+   "provider": "咕嘎云机场",
+   "region": "国内",
+   "title": "咕嘎云机场｜7天10GB试用",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "7天10GB试用",
+   "evidence": "7天10GB试用",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/dq27tj",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31e1b91adb9a6d9f",
+   "provider": "狗狗加速机场",
+   "region": "国内",
+   "title": "狗狗加速机场｜3天，每天1GB的试用",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "3天，每天1GB的试用",
+   "evidence": "3天，每天1GB的试用",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/dq27tj",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "335b35d3f4f7fcaa",
+   "provider": "百变小樱机场",
+   "region": "国内",
+   "title": "百变小樱机场｜24小时试用5GB",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "24小时试用5GB",
+   "evidence": "24小时试用5GB",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/qcwdff",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7fd4fa81224caadc",
+   "provider": "网际快车",
+   "region": "国内",
+   "title": "网际快车｜价格：免费试用，¥6.8/20GB起",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "价格：免费试用，¥6.8/20GB起",
+   "evidence": "价格：免费试用，¥6.8/20GB起",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/wjkc",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "55b42c207bca06bf",
+   "provider": "网际快车",
+   "region": "国内",
+   "title": "网际快车｜vpsknow（3小时/5GB）",
+   "category": "免费试用",
+   "coupon_code": "vpsknow",
+   "description": "试用券: vpsknow（3小时/5GB）",
+   "evidence": "试用券: vpsknow（3小时/5GB）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/wjkc",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ed5a409bfbe7a7aa",
+   "provider": "喵喵网络",
+   "region": "国内",
+   "title": "喵喵网络｜价格：免费试用，¥8/月起（季9折/半年买5送1/年买9送3）",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "价格：免费试用，¥8/月起（季9折/半年买5送1/年买9送3）",
+   "evidence": "价格：免费试用，¥8/月起（季9折/半年买5送1/年买9送3）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/vpnmiao",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ebd5204e1ad985b2",
+   "provider": "熊猫cloud",
+   "region": "国内",
+   "title": "熊猫cloud｜价格：¥8试用；¥7/月50GB",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "价格：¥8试用；¥7/月50GB",
+   "evidence": "价格：¥8试用；¥7/月50GB",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/cly",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b88eaab9b6319e42",
+   "provider": "Phantom",
+   "region": "国内",
+   "title": "Phantom｜注册送 1 天 5GB，NanoCloud 同样支持。",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "注册送 1 天 5GB，NanoCloud 同样支持。",
+   "evidence": "注册送 1 天 5GB，NanoCloud 同样支持。",
+   "source_id": "zuimengyun-airports",
+   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "source_url": "https://github.com/zuimengyun/pianyijichang",
+   "provider_url": "https://pin.dianping.men/auth/register?code=V1TksbQ0",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d014e98aea0ed073",
+   "provider": "宝贝云",
+   "region": "国内",
+   "title": "宝贝云｜注册送 10GB（24 小时）。",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "注册送 10GB（24 小时）。",
+   "evidence": "注册送 10GB（24 小时）。",
+   "source_id": "zuimengyun-airports",
+   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "source_url": "https://github.com/zuimengyun/pianyijichang",
+   "provider_url": "https://web1.bby011.com/#/register?code=hS7GuU36",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8bba1cc2e594c76c",
+   "provider": "runway 云",
+   "region": "国内",
+   "title": "runway 云｜注册送 6GB（24 小时），速度表现不错。目前试用暂停",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "注册送 6GB（24 小时），速度表现不错。目前试用暂停",
+   "evidence": "注册送 6GB（24 小时），速度表现不错。目前试用暂停",
+   "source_id": "zuimengyun-airports",
+   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "source_url": "https://github.com/zuimengyun/pianyijichang",
+   "provider_url": "https://ydzzyujrrv.runwayhz.com/#/register?code=wK8qAeCM",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fcf14dd8e8218c5f",
+   "provider": "网际快车",
+   "region": "国内",
+   "title": "网际快车｜注册送 5GB，官方标注 24 小时，通常几小时即可体验。",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "注册送 5GB，官方标注 24 小时，通常几小时即可体验。",
+   "evidence": "注册送 5GB，官方标注 24 小时，通常几小时即可体验。",
+   "source_id": "zuimengyun-airports",
+   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "source_url": "https://github.com/zuimengyun/pianyijichang",
+   "provider_url": "https://d5.xn--66tw07h.com/?c=UEXRNB",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00e4983f73b6f70f",
+   "provider": "迅连",
+   "region": "国内",
+   "title": "迅连｜注册送 10GB（1 天有效）。",
+   "category": "免费试用",
+   "coupon_code": null,
+   "description": "注册送 10GB（1 天有效）。",
+   "evidence": "注册送 10GB（1 天有效）。",
+   "source_id": "zuimengyun-airports",
+   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "source_url": "https://github.com/zuimengyun/pianyijichang",
+   "provider_url": "https://github.com/jichang2026/xunlianjichang-vpn",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f9d828a6afe15355",
+   "provider": "ikuuu鸡场",
+   "region": "国内",
+   "title": "ikuuu鸡场｜每月白嫖50G 有香港日本节点（如果域名被墙会换一个域名，此处不一定是最新，节点有点万人骑了",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "每月白嫖50G 有香港日本节点（如果域名被墙会换一个域名，此处不一定是最新，节点有点万人骑了，小心风险）",
+   "evidence": "每月白嫖50G 有香港日本节点（如果域名被墙会换一个域名，此处不一定是最新，节点有点万人骑了，小心风险）",
+   "source_id": "vikutorika-airports",
+   "source_name": "个人机场与订阅汇总（GitHub Vikutorika）",
+   "source_url": "https://github.com/Vikutorika/Airports",
+   "provider_url": "https://ikuuu.pw",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：个人机场与订阅汇总（GitHub Vikutorika）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "051223832ff5d060",
+   "provider": "Proton VPN",
+   "region": "海外",
+   "title": "Proton VPN Free 免费套餐（不限流量）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：不限流量、不限速、无广告、无日志，官方称永久免费；免费版限 1 台设备。",
+   "evidence": "免费套餐：不限流量、不限速、无广告、无日志，官方称永久免费；免费版限 1 台设备。",
+   "source_id": "protonvpn-free",
+   "source_name": "Proton VPN 官网",
+   "source_url": "https://protonvpn.com/free-vpn",
+   "provider_url": "https://protonvpn.com/free-vpn",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：Proton VPN 官网",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5bb748f0acb225bf",
+   "provider": "hide.me",
+   "region": "海外",
+   "title": "hide.me Free 免费套餐（终身免费）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：终身免费（非试用），无需注册；免费版可选 8 个服务器位置、同时连接 1 台设备，官方页面称不限制流量。",
+   "evidence": "免费套餐：终身免费（非试用），无需注册；免费版可选 8 个服务器位置、同时连接 1 台设备，官方页面称不限制流量。",
+   "source_id": "hideme-free",
+   "source_name": "hide.me 官网",
+   "source_url": "https://hide.me/en/free-vpn",
+   "provider_url": "https://hide.me/en/free-vpn",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:27+00:00",
+   "last_seen": "2026-12-31T12:50:27+00:00",
+   "last_checked": "2026-12-31T12:50:27+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：hide.me 官网",
+     "at": "2026-12-31T12:50:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b565a7281aeb4beb",
+   "provider": "TunnelBear",
+   "region": "海外",
+   "title": "TunnelBear Free 免费套餐（每月 2GB）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：每月 2GB 免费流量，无需付费即可使用。",
+   "evidence": "免费套餐：每月 2GB 免费流量，无需付费即可使用。",
+   "source_id": "tunnelbear-free",
+   "source_name": "TunnelBear 官网",
+   "source_url": "https://www.tunnelbear.com/pricing",
+   "provider_url": "https://www.tunnelbear.com/pricing",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：TunnelBear 官网",
+     "at": "2026-12-31T12:50:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "41268fc7438394b6",
+   "provider": "ZoogVPN",
+   "region": "海外",
+   "title": "ZoogVPN Free 免费套餐（每月 10GB）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：每月 10GB 免费流量，5 个免费节点（美国、英国、荷兰、德国、新加坡），无需信用卡，同时连接 1 台设备。",
+   "evidence": "免费套餐：每月 10GB 免费流量，5 个免费节点（美国、英国、荷兰、德国、新加坡），无需信用卡，同时连接 1 台设备。",
+   "source_id": "zoogvpn-free",
+   "source_name": "ZoogVPN 官网",
+   "source_url": "https://zoogvpn.com/free-vpn/",
+   "provider_url": "https://zoogvpn.com/free-vpn/",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：ZoogVPN 官网",
+     "at": "2026-12-31T12:50:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d5d709c6a3aa7a8",
+   "provider": "PrivadoVPN",
+   "region": "海外",
+   "title": "PrivadoVPN Free 免费套餐（每月 10GB）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：每月 10GB 免费流量，13 个服务器位置，无需信用卡。",
+   "evidence": "免费套餐：每月 10GB 免费流量，13 个服务器位置，无需信用卡。",
+   "source_id": "privadovpn-free",
+   "source_name": "PrivadoVPN 官网",
+   "source_url": "https://privadovpn.com/",
+   "provider_url": "https://privadovpn.com/",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：PrivadoVPN 官网",
+     "at": "2026-12-31T12:50:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "221f29fe763a20ee",
+   "provider": "Windscribe",
+   "region": "海外",
+   "title": "Windscribe Free 免费套餐（每月 10GB）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：绑定邮箱后每月 10GB（不填邮箱 2GB），10 个国家节点，账号内不限设备数，无需信用卡。",
+   "evidence": "免费套餐：绑定邮箱后每月 10GB（不填邮箱 2GB），10 个国家节点，账号内不限设备数，无需信用卡。",
+   "source_id": "windscribe-free",
+   "source_name": "Windscribe 官网",
+   "source_url": "https://windscribe.com/features/free-vpn",
+   "provider_url": "https://windscribe.com/features/free-vpn",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:28+00:00",
+   "last_seen": "2026-12-31T12:50:28+00:00",
+   "last_checked": "2026-12-31T12:50:28+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：Windscribe 官网",
+     "at": "2026-12-31T12:50:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62b4ef104d70c58d",
+   "provider": "Hotspot Shield",
+   "region": "海外",
+   "title": "Hotspot Shield Free 免费套餐（无广告）",
+   "category": "免费套餐",
+   "coupon_code": null,
+   "description": "免费套餐：无广告、官方页面标注不限带宽，同时连接 1 台设备，无需信用卡。",
+   "evidence": "免费套餐：无广告、官方页面标注不限带宽，同时连接 1 台设备，无需信用卡。",
+   "source_id": "hotspotshield-free",
+   "source_name": "Hotspot Shield 官网",
+   "source_url": "https://www.hotspotshield.com/free-vpn/",
+   "provider_url": "https://www.hotspotshield.com/free-vpn/",
+   "trust_level": "official",
+   "status": "来源页面确认",
+   "status_note": "官网页面已检测到相关表述",
+   "risk_flag": null,
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:29+00:00",
+   "last_seen": "2026-12-31T12:50:29+00:00",
+   "last_checked": "2026-12-31T12:50:29+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：Hotspot Shield 官网",
+     "at": "2026-12-31T12:50:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "720ecc4258940495",
+   "provider": "咕嘎云机场",
+   "region": "国内",
+   "title": "咕嘎云机场｜全场9折 新用户9折码（码：NYN9Z）",
+   "category": "新人福利",
+   "coupon_code": "NYN9Z",
+   "description": "全场9折 新用户9折码",
+   "evidence": "全场9折 新用户9折码",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/dq27tj",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1cb976e16c2cee34",
+   "provider": "乌龟加速机场",
+   "region": "国内",
+   "title": "乌龟加速机场｜5折 首次购买（码：clashx.cc）",
+   "category": "新人福利",
+   "coupon_code": "clashx.cc",
+   "description": "5折 首次购买",
+   "evidence": "5折 首次购买",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/nbghrj",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11e7c9bcf6814a91",
+   "provider": "WgetCloud机场",
+   "region": "国内",
+   "title": "WgetCloud机场｜85折体验 新用户",
+   "category": "新人福利",
+   "coupon_code": null,
+   "description": "85折体验 新用户",
+   "evidence": "85折体验 新用户",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/p6d3uc",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3ea459d88209e605",
+   "provider": "红杏云机场",
+   "region": "国内",
+   "title": "红杏云机场｜全场8.8折 新用户专享首单8.8折优惠码（码：hx2026）",
+   "category": "新人福利",
+   "coupon_code": "hx2026",
+   "description": "全场8.8折 新用户专享首单8.8折优惠码",
+   "evidence": "全场8.8折 新用户专享首单8.8折优惠码",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/xmjwtx",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2e3f16d07ded70a2",
+   "provider": "糖果云机场",
+   "region": "国内",
+   "title": "糖果云机场｜全场8.8折 首次购买限用一次（码：candy2026）",
+   "category": "新人福利",
+   "coupon_code": "candy2026",
+   "description": "全场8.8折 首次购买限用一次",
+   "evidence": "全场8.8折 首次购买限用一次",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/srba8y",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "accd67fbff510fff",
+   "provider": "唯兔云专线机场",
+   "region": "国内",
+   "title": "唯兔云专线机场｜9折 新人首次9折，79年付包除外（码：rabbit）",
+   "category": "新人福利",
+   "coupon_code": "rabbit",
+   "description": "9折 新人首次9折，79年付包除外",
+   "evidence": "9折 新人首次9折，79年付包除外",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/hbep8f",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f7fc9062c5bd77c5",
+   "provider": "U1S1专线机场",
+   "region": "国内",
+   "title": "U1S1专线机场｜85折 新人特惠85折（96年包不适用）（码：U1S1）",
+   "category": "新人福利",
+   "coupon_code": "U1S1",
+   "description": "85折 新人特惠85折（96年包不适用）",
+   "evidence": "85折 新人特惠85折（96年包不适用）",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/h8aqzv",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a17fa6d02bec11d1",
+   "provider": "CyberGuard机场",
+   "region": "国内",
+   "title": "CyberGuard机场｜全场75折，12月福利活动 稳定机场（码：DEC2026R）",
+   "category": "优惠码/折扣",
+   "coupon_code": "DEC2026R",
+   "description": "全场75折，12月福利活动 稳定机场",
+   "evidence": "全场75折，12月福利活动 稳定机场",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/a64sw2",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026年12月31日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a10f3cf89959b2bd",
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "title": "Taffy塔菲云机场｜8.0折 全场套餐（码：taffy双蛋盛宴）",
+   "category": "优惠码/折扣",
+   "coupon_code": "taffy双蛋盛宴",
+   "description": "8.0折 全场套餐",
+   "evidence": "8.0折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/vanq02",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3356f4f299876a8",
+   "provider": "Mitce机场",
+   "region": "国内",
+   "title": "Mitce机场｜8.0折 通用套餐（码：3YG2TU）",
+   "category": "优惠码/折扣",
+   "coupon_code": "3YG2TU",
+   "description": "8.0折 通用套餐",
+   "evidence": "8.0折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/mt01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "375e3757818b1c1e",
+   "provider": "SpiderVenomous毒蜘蛛机场",
+   "region": "国内",
+   "title": "SpiderVenomous毒蜘蛛机场｜9.0折 通用套餐（码：66F88）",
+   "category": "优惠码/折扣",
+   "coupon_code": "66F88",
+   "description": "9.0折 通用套餐",
+   "evidence": "9.0折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yh04",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f0de09248fb23d67",
+   "provider": "StepFly阶跃云机场",
+   "region": "国内",
+   "title": "StepFly阶跃云机场｜7.0折 通用套餐（码：stepfly）",
+   "category": "优惠码/折扣",
+   "coupon_code": "stepfly",
+   "description": "7.0折 通用套餐",
+   "evidence": "7.0折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/sf01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1129f34e345104a3",
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "title": "JFCloud疾风云机场｜9.0折 半年套餐（码：halfyear9）",
+   "category": "优惠码/折扣",
+   "coupon_code": "halfyear9",
+   "description": "9.0折 半年套餐",
+   "evidence": "9.0折 半年套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/jf01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4204c3533da0b8f",
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "title": "JFCloud疾风云机场｜6.9折 年付套餐（码：jf5169）",
+   "category": "优惠码/折扣",
+   "coupon_code": "jf5169",
+   "description": "6.9折 年付套餐",
+   "evidence": "6.9折 年付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/jf01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8afdb3d08b01e53b",
+   "provider": "JFCloud疾风云机场",
+   "region": "国内",
+   "title": "JFCloud疾风云机场｜6.5折 两年套餐（码：jff5165）",
+   "category": "优惠码/折扣",
+   "coupon_code": "jff5165",
+   "description": "6.5折 两年套餐",
+   "evidence": "6.5折 两年套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/jf01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "212111fe10f4582c",
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "title": "YangFanCloud扬帆云机场｜9.0折 半年付（码：halfyear9）",
+   "category": "优惠码/折扣",
+   "coupon_code": "halfyear9",
+   "description": "9.0折 半年付",
+   "evidence": "9.0折 半年付",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yang01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "789b524ac24bcc07",
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "title": "YangFanCloud扬帆云机场｜6.9折 年付（码：yf5169）",
+   "category": "优惠码/折扣",
+   "coupon_code": "yf5169",
+   "description": "6.9折 年付",
+   "evidence": "6.9折 年付",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yang01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "236ba148efedb7e4",
+   "provider": "YangFanCloud扬帆云机场",
+   "region": "国内",
+   "title": "YangFanCloud扬帆云机场｜6.5折 两年付（码：yf5165）",
+   "category": "优惠码/折扣",
+   "coupon_code": "yf5165",
+   "description": "6.5折 两年付",
+   "evidence": "6.5折 两年付",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yang01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4fd65850f7aa753",
+   "provider": "YtooVPN歪兔专线机场",
+   "region": "国内",
+   "title": "YtooVPN歪兔专线机场｜8.5折 全场套餐（Air / Team 除外）（码：AQV747）",
+   "category": "优惠码/折扣",
+   "coupon_code": "AQV747",
+   "description": "8.5折 全场套餐（Air / Team 除外）",
+   "evidence": "8.5折 全场套餐（Air / Team 除外）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yt01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d509741600516007",
+   "provider": "FlowerCloud花云机场",
+   "region": "国内",
+   "title": "FlowerCloud花云机场｜8.0折 全场套餐（Air、企业套餐除外）（码：M7VL8SAK5R）",
+   "category": "优惠码/折扣",
+   "coupon_code": "M7VL8SAK5R",
+   "description": "8.0折 全场套餐（Air、企业套餐除外）",
+   "evidence": "8.0折 全场套餐（Air、企业套餐除外）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/fc01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-31",
+   "expiry_text": "2026-12-31（🟢 剩0天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c8ecf7a7a491e5d2",
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "title": "NianYun念云机场｜9.3折 一次性套餐（长情伴及专线，含重置流量）（码：Frost2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Frost2027",
+   "description": "9.3折 一次性套餐（长情伴及专线，含重置流量）",
+   "evidence": "9.3折 一次性套餐（长情伴及专线，含重置流量）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xny01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-01",
+   "expiry_text": "2027-01-01（🟢 剩1天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "17fa5b7a110e10cd",
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "title": "NianYun念云机场｜8.5折 普通及专线周期套餐（月付、季付）（码：Snow2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Snow2027",
+   "description": "8.5折 普通及专线周期套餐（月付、季付）",
+   "evidence": "8.5折 普通及专线周期套餐（月付、季付）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xny01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-01",
+   "expiry_text": "2027-01-01（🟢 剩1天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "92cab1f2849941ad",
+   "provider": "NIVA Network机场",
+   "region": "国内",
+   "title": "NIVA Network机场｜7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）（码：NIVA2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "NIVA2027",
+   "description": "7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）",
+   "evidence": "7.5折 NIVA/MIO新购及续费（含一次性，不含流量重置）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/niva03",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-01",
+   "expiry_text": "2027-01-01（🟢 剩1天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c1c8c3e4ddfed2d4",
+   "provider": "DengTa灯塔加速器机场",
+   "region": "国内",
+   "title": "DengTa灯塔加速器机场｜7.5折 全场套餐（码：DKSSFF7ZTUT5）",
+   "category": "优惠码/折扣",
+   "coupon_code": "DKSSFF7ZTUT5",
+   "description": "7.5折 全场套餐",
+   "evidence": "7.5折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/dt01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-01",
+   "expiry_text": "2027-01-01（🟢 剩1天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e982153c68d628c1",
+   "provider": "LiangXin良心云机场",
+   "region": "国内",
+   "title": "LiangXin良心云机场｜7.0折 以订单结算页面为准（码：元旦LXY）",
+   "category": "优惠码/折扣",
+   "coupon_code": "元旦LXY",
+   "description": "7.0折 以订单结算页面为准",
+   "evidence": "7.0折 以订单结算页面为准",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/lx01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-02",
+   "expiry_text": "2027-01-02（🟢 剩2天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a3332ed3fb85bf50",
+   "provider": "QiHao七号星球机场",
+   "region": "国内",
+   "title": "QiHao七号星球机场｜7.0折 年付套餐（码：YDKLN）",
+   "category": "优惠码/折扣",
+   "coupon_code": "YDKLN",
+   "description": "7.0折 年付套餐",
+   "evidence": "7.0折 年付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/7p01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-02",
+   "expiry_text": "2027-01-02（🟢 剩2天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "157e241837f0f78f",
+   "provider": "赔钱机场",
+   "region": "国内",
+   "title": "赔钱机场｜全场7折，赔钱机场双旦活动 稳定机场（码：恭喜通关2026）",
+   "category": "优惠码/折扣",
+   "coupon_code": "恭喜通关2026",
+   "description": "全场7折，赔钱机场双旦活动 稳定机场",
+   "evidence": "全场7折，赔钱机场双旦活动 稳定机场",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://赔钱.com/#/register?code=RJXPmRBE",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027年1月3日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "288bcf42a3378a73",
+   "provider": "69Yun 69云机场",
+   "region": "国内",
+   "title": "69Yun 69云机场｜8.0折 全场套餐（码：69yun-80%off）",
+   "category": "优惠码/折扣",
+   "coupon_code": "69yun-80%off",
+   "description": "8.0折 全场套餐",
+   "evidence": "8.0折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/6903",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a5f1ceb04798d5d",
+   "provider": "StepFly阶跃云机场",
+   "region": "国内",
+   "title": "StepFly阶跃云机场｜6.5折 全场套餐（码：stepfly65）",
+   "category": "优惠码/折扣",
+   "coupon_code": "stepfly65",
+   "description": "6.5折 全场套餐",
+   "evidence": "6.5折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/sf01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f615b90fbe85ebf3",
+   "provider": "peiqianjichang赔钱机场",
+   "region": "国内",
+   "title": "peiqianjichang赔钱机场｜7.0折 全场套餐（码：恭喜通关2026）",
+   "category": "优惠码/折扣",
+   "coupon_code": "恭喜通关2026",
+   "description": "7.0折 全场套餐",
+   "evidence": "7.0折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/pq02",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "865c8ac8bc768130",
+   "provider": "ChuiXueCloud吹雪云机场",
+   "region": "国内",
+   "title": "ChuiXueCloud吹雪云机场｜7.5折 所有套餐（码：元旦）",
+   "category": "优惠码/折扣",
+   "coupon_code": "元旦",
+   "description": "7.5折 所有套餐",
+   "evidence": "7.5折 所有套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/cx01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c2fea15a5ab99d54",
+   "provider": "HuaHai花海云机场",
+   "region": "国内",
+   "title": "HuaHai花海云机场｜7.5折 全场套餐（码：TTKX）",
+   "category": "优惠码/折扣",
+   "coupon_code": "TTKX",
+   "description": "7.5折 全场套餐",
+   "evidence": "7.5折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/hh01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c40b9f365f7e0375",
+   "provider": "SpiderVenomous毒蜘蛛机场",
+   "region": "国内",
+   "title": "SpiderVenomous毒蜘蛛机场｜9.0折 月付（码：55AA22）",
+   "category": "优惠码/折扣",
+   "coupon_code": "55AA22",
+   "description": "9.0折 月付",
+   "evidence": "9.0折 月付",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yh04",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "264d97a56ad346d4",
+   "provider": "SpiderVenomous毒蜘蛛机场",
+   "region": "国内",
+   "title": "SpiderVenomous毒蜘蛛机场｜8.5折 季付（码：55YY22）",
+   "category": "优惠码/折扣",
+   "coupon_code": "55YY22",
+   "description": "8.5折 季付",
+   "evidence": "8.5折 季付",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yh04",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3da15077de1e08e9",
+   "provider": "SpiderVenomous毒蜘蛛机场",
+   "region": "国内",
+   "title": "SpiderVenomous毒蜘蛛机场｜8.0折 半年付（码：55KK22）",
+   "category": "优惠码/折扣",
+   "coupon_code": "55KK22",
+   "description": "8.0折 半年付",
+   "evidence": "8.0折 半年付",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yh04",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-03",
+   "expiry_text": "2027-01-03（🟢 剩3天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a0aac7d82eb88edd",
+   "provider": "EdNovas云机场",
+   "region": "国内",
+   "title": "EdNovas云机场｜8.0折 全场套餐（码：happynewyear）",
+   "category": "优惠码/折扣",
+   "coupon_code": "happynewyear",
+   "description": "8.0折 全场套餐",
+   "evidence": "8.0折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/ed01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-04",
+   "expiry_text": "2027-01-04（🟢 剩4天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b6277eb15e4cf9f",
+   "provider": "咕嘎云机场",
+   "region": "国内",
+   "title": "咕嘎云机场｜全场8折 双旦限时优惠",
+   "category": "优惠码/折扣",
+   "coupon_code": null,
+   "description": "全场8折 双旦限时优惠",
+   "evidence": "全场8折 双旦限时优惠",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/dq27tj",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027年1月5日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f78018b34e8608c8",
+   "provider": "AckNetwork机场",
+   "region": "国内",
+   "title": "AckNetwork机场｜8.8折 周期套餐（极速畅享/优选加速/极致飞跃）（码：ACK2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "ACK2027",
+   "description": "8.8折 周期套餐（极速畅享/优选加速/极致飞跃）",
+   "evidence": "8.8折 周期套餐（极速畅享/优选加速/极致飞跃）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/ack01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "969159bdd4dc0cde",
+   "provider": "YifenCloud一分机场",
+   "region": "国内",
+   "title": "YifenCloud一分机场｜8.0折 全场套餐（码：New Year's Day Welfare Shopping）",
+   "category": "优惠码/折扣",
+   "coupon_code": "New Year's Day Welfare Shopping",
+   "description": "8.0折 全场套餐",
+   "evidence": "8.0折 全场套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yf01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50313fa8bcf9e764",
+   "provider": "GugaCloud咕嘎云(奈云)机场",
+   "region": "国内",
+   "title": "GugaCloud咕嘎云(奈云)机场｜8.0折 Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB",
+   "category": "优惠码/折扣",
+   "coupon_code": null,
+   "description": "8.0折 Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB",
+   "evidence": "8.0折 Basic 9折，Pro/Max 8折，符合条件赠100/200/300 GiB",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/gu01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3c0d1824a0deea19",
+   "provider": "LanYun博纳斯蓝云机场",
+   "region": "国内",
+   "title": "LanYun博纳斯蓝云机场｜9.0折 年付套餐（码：lanyun2026）",
+   "category": "优惠码/折扣",
+   "coupon_code": "lanyun2026",
+   "description": "9.0折 年付套餐",
+   "evidence": "9.0折 年付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/lan01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "835bf4e2c489be0f",
+   "provider": "LanYun博纳斯蓝云机场",
+   "region": "国内",
+   "title": "LanYun博纳斯蓝云机场｜7.0元 2027元旦抵扣券（码：lanyun777）",
+   "category": "优惠码/折扣",
+   "coupon_code": "lanyun777",
+   "description": "7.0元 2027元旦抵扣券",
+   "evidence": "7.0元 2027元旦抵扣券",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/lan01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aacf663045efa49f",
+   "provider": "LanYun博纳斯蓝云机场",
+   "region": "国内",
+   "title": "LanYun博纳斯蓝云机场｜8.0折 圣诞全平台（码：Christmas）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Christmas",
+   "description": "8.0折 圣诞全平台",
+   "evidence": "8.0折 圣诞全平台",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/lan01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-05",
+   "expiry_text": "2027-01-05（🟢 剩5天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4156ba9694416542",
+   "provider": "KenDeJi肯の机机场",
+   "region": "国内",
+   "title": "KenDeJi肯の机机场｜9.0折 通用套餐（码：JOY10）",
+   "category": "优惠码/折扣",
+   "coupon_code": "JOY10",
+   "description": "9.0折 通用套餐",
+   "evidence": "9.0折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/kdj01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-07",
+   "expiry_text": "2027-01-07（🟢 剩7天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d99ad953c97ddc18",
+   "provider": "肥猫云",
+   "region": "国内",
+   "title": "肥猫云｜8折 年付（年付加强版除外）（码：FM202780）",
+   "category": "优惠码/折扣",
+   "coupon_code": "FM202780",
+   "description": "8折 年付（年付加强版除外）",
+   "evidence": "8折 年付（年付加强版除外）",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/um2wxw",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-20",
+   "expiry_text": "2027年1月20日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dac6b6c01a87a790",
+   "provider": "肥猫云",
+   "region": "国内",
+   "title": "肥猫云｜85折 月/季/半年付（年付加强版除外）跨年特惠（码：FM202785）",
+   "category": "优惠码/折扣",
+   "coupon_code": "FM202785",
+   "description": "85折 月/季/半年付（年付加强版除外）跨年特惠",
+   "evidence": "85折 月/季/半年付（年付加强版除外）跨年特惠",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/um2wxw",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-01-20",
+   "expiry_text": "2027年1月20日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8079e3101027253d",
+   "provider": "YiYun逸云机场",
+   "region": "国内",
+   "title": "YiYun逸云机场｜9.0折 通用套餐（码：YY90）",
+   "category": "优惠码/折扣",
+   "coupon_code": "YY90",
+   "description": "9.0折 通用套餐",
+   "evidence": "9.0折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/yi01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-02-28",
+   "expiry_text": "2027-02-28（🟢 剩59天）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2472ea98bb1301ff",
+   "provider": "红杏云机场",
+   "region": "国内",
+   "title": "红杏云机场｜全场8.8折 不限套餐，全场通用（码：红杏云全新升级2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "红杏云全新升级2027",
+   "description": "全场8.8折 不限套餐，全场通用",
+   "evidence": "全场8.8折 不限套餐，全场通用",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/xmjwtx",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2027-03-10",
+   "expiry_text": "2027年3月10日",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "316e1d583ebf3fd1",
+   "provider": "一枝红杏加速器",
+   "region": "国内",
+   "title": "一枝红杏加速器｜全场9折 老牌机场，服务时长超过12年+（码：11meigui）",
+   "category": "优惠码/折扣",
+   "coupon_code": "11meigui",
+   "description": "全场9折 老牌机场，服务时长超过12年+",
+   "evidence": "全场9折 老牌机场，服务时长超过12年+",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/cuakh4",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4feb2a60da99be83",
+   "provider": "CyberGuard机场",
+   "region": "国内",
+   "title": "CyberGuard机场｜全场75 折 稳定机场（码：11meigui）",
+   "category": "优惠码/折扣",
+   "coupon_code": "11meigui",
+   "description": "全场75 折 稳定机场",
+   "evidence": "全场75 折 稳定机场",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/a64sw2",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf58675a30e49d8b",
+   "provider": "CyberGuard机场",
+   "region": "国内",
+   "title": "CyberGuard机场｜全场75 折 稳定机场（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "全场75 折 稳定机场",
+   "evidence": "全场75 折 稳定机场",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/a64sw2",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "caa623969314a469",
+   "provider": "BigME.Pro大米机场",
+   "region": "国内",
+   "title": "BigME.Pro大米机场｜全场9折 全场9折，新老客户都适用（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "全场9折 全场9折，新老客户都适用",
+   "evidence": "全场9折 全场9折，新老客户都适用",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/kfhpxe",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2bd8d40b206f1ad7",
+   "provider": "BigME.Pro大米机场",
+   "region": "国内",
+   "title": "BigME.Pro大米机场｜全场9折 10元或者以上的月费/年费可以用（码：happy90%）",
+   "category": "优惠码/折扣",
+   "coupon_code": "happy90%",
+   "description": "全场9折 10元或者以上的月费/年费可以用",
+   "evidence": "全场9折 10元或者以上的月费/年费可以用",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/kfhpxe",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d271c178ca638ae",
+   "provider": "肥猫云",
+   "region": "国内",
+   "title": "肥猫云｜9折 月/季/半年付（年付加强版除外）跨年特惠（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "9折 月/季/半年付（年付加强版除外）跨年特惠",
+   "evidence": "9折 月/季/半年付（年付加强版除外）跨年特惠",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/um2wxw",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "47c0e7b15084bb53",
+   "provider": "咕嘎云机场",
+   "region": "国内",
+   "title": "咕嘎云机场｜全场8折 优惠码活动（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "全场8折 优惠码活动",
+   "evidence": "全场8折 优惠码活动",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/dq27tj",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d0579108c8c3065d",
+   "provider": "雪橇云机场",
+   "region": "国内",
+   "title": "雪橇云机场｜全场85 折 稳定机场（码：11meigui）",
+   "category": "优惠码/折扣",
+   "coupon_code": "11meigui",
+   "description": "全场85 折 稳定机场",
+   "evidence": "全场85 折 稳定机场",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/s9u7kg",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "054e6cfc8c244b03",
+   "provider": "红杏云机场",
+   "region": "国内",
+   "title": "红杏云机场｜全场8折 全场8折，新老客户都适用，可以使用2次（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "全场8折 全场8折，新老客户都适用，可以使用2次",
+   "evidence": "全场8折 全场8折，新老客户都适用，可以使用2次",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/xmjwtx",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95d65765a8320061",
+   "provider": "精靈學院机场",
+   "region": "国内",
+   "title": "精靈學院机场｜九五折优惠 季付 半年付 年付可用（不限时套餐不适用）（码：New2025）",
+   "category": "优惠码/折扣",
+   "coupon_code": "New2025",
+   "description": "九五折优惠 季付 半年付 年付可用（不限时套餐不适用）",
+   "evidence": "九五折优惠 季付 半年付 年付可用（不限时套餐不适用）",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/5ww7z6",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d471f0ac9fbfba77",
+   "provider": "疾风云机场",
+   "region": "国内",
+   "title": "疾风云机场｜7折优惠 年费7折优惠（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "7折优惠 年费7折优惠",
+   "evidence": "7折优惠 年费7折优惠",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/cwewxe",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53f8e8605360f07d",
+   "provider": "扬帆云",
+   "region": "国内",
+   "title": "扬帆云｜7折 年费7.0折优惠（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "7折 年费7.0折优惠",
+   "evidence": "7折 年费7.0折优惠",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/cpg4r7",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4a28fff458cddd3",
+   "provider": "蓝帆云机场",
+   "region": "国内",
+   "title": "蓝帆云机场｜7折优惠 年付套餐（码：lanfan）",
+   "category": "优惠码/折扣",
+   "coupon_code": "lanfan",
+   "description": "7折优惠 年付套餐",
+   "evidence": "7折优惠 年付套餐",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/6t7yf3",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6adb90b19a49000e",
+   "provider": "扬帆云",
+   "region": "国内",
+   "title": "扬帆云｜7折 年付7折（码：618）",
+   "category": "优惠码/折扣",
+   "coupon_code": "618",
+   "description": "7折 年付7折",
+   "evidence": "7折 年付7折",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/cpg4r7",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4895b99cb3b62d71",
+   "provider": "糖果云机场",
+   "region": "国内",
+   "title": "糖果云机场｜全场7折 可用两次（码：clashx.cc）",
+   "category": "优惠码/折扣",
+   "coupon_code": "clashx.cc",
+   "description": "全场7折 可用两次",
+   "evidence": "全场7折 可用两次",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/srba8y",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1af8b47f4040d1f7",
+   "provider": "闪电猫机场",
+   "region": "国内",
+   "title": "闪电猫机场｜年付8折 年付8折优惠",
+   "category": "优惠码/折扣",
+   "coupon_code": null,
+   "description": "年付8折 年付8折优惠",
+   "evidence": "年付8折 年付8折优惠",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/6p9tjh",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ba18c65c27c6f229",
+   "provider": "尔湾云机场",
+   "region": "国内",
+   "title": "尔湾云机场｜7折 VPN年费7折限时抢（码：ss12）",
+   "category": "优惠码/折扣",
+   "coupon_code": "ss12",
+   "description": "7折 VPN年费7折限时抢",
+   "evidence": "7折 VPN年费7折限时抢",
+   "source_id": "jctz123-coupons",
+   "source_name": "机场优惠码大全（GitHub jctz123）",
+   "source_url": "https://github.com/jctz123/jichangtizi-youhuima",
+   "provider_url": "https://go2lk.pages.dev/6pj3nw",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:25+00:00",
+   "last_seen": "2026-12-31T12:50:25+00:00",
+   "last_checked": "2026-12-31T12:50:25+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场优惠码大全（GitHub jctz123）",
+     "at": "2026-12-31T12:50:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6732c245b5d64a4",
+   "provider": "LanYun博纳斯蓝云机场",
+   "region": "国内",
+   "title": "LanYun博纳斯蓝云机场｜8.0折 新年付套餐（码：lanyun2027）",
+   "category": "优惠码/折扣",
+   "coupon_code": "lanyun2027",
+   "description": "8.0折 新年付套餐",
+   "evidence": "8.0折 新年付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/lan01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "80ef2e6a4ce2055e",
+   "provider": "Murss穆尔斯机场",
+   "region": "国内",
+   "title": "Murss穆尔斯机场｜9.0折 通用套餐（码：Muess）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Muess",
+   "description": "9.0折 通用套餐",
+   "evidence": "9.0折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/mr01",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "123b8b01c25d9f40",
+   "provider": "98K机场",
+   "region": "国内",
+   "title": "98K机场｜9.5折 季付套餐（码：98k999）",
+   "category": "优惠码/折扣",
+   "coupon_code": "98k999",
+   "description": "9.5折 季付套餐",
+   "evidence": "9.5折 季付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/98k10",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "84fd76b788e8f703",
+   "provider": "98K机场",
+   "region": "国内",
+   "title": "98K机场｜9.0折 半年付套餐（码：98k666）",
+   "category": "优惠码/折扣",
+   "coupon_code": "98k666",
+   "description": "9.0折 半年付套餐",
+   "evidence": "9.0折 半年付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/98k10",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "72cbb4a5b36c7f76",
+   "provider": "98K机场",
+   "region": "国内",
+   "title": "98K机场｜8.5折 年付套餐（码：98k888）",
+   "category": "优惠码/折扣",
+   "coupon_code": "98k888",
+   "description": "8.5折 年付套餐",
+   "evidence": "8.5折 年付套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/98k10",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "97888fb0ecd29094",
+   "provider": "NiceCloud耐思云机场",
+   "region": "国内",
+   "title": "NiceCloud耐思云机场｜9.5折 通用套餐（码：NICECLOUD）",
+   "category": "优惠码/折扣",
+   "coupon_code": "NICECLOUD",
+   "description": "9.5折 通用套餐",
+   "evidence": "9.5折 通用套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/nc03",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbcdc5d75fc6abd3",
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "title": "Taffy塔菲云机场｜立减3元 全套餐（单次使用）（码：taffy666）",
+   "category": "优惠码/折扣",
+   "coupon_code": "taffy666",
+   "description": "立减3元 全套餐（单次使用）",
+   "evidence": "立减3元 全套餐（单次使用）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/vanq02",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "513f39f7a165c7c9",
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "title": "Taffy塔菲云机场｜9.0折 全站除微光外季度及以上套餐（码：taffy不烧心）",
+   "category": "优惠码/折扣",
+   "coupon_code": "taffy不烧心",
+   "description": "9.0折 全站除微光外季度及以上套餐",
+   "evidence": "9.0折 全站除微光外季度及以上套餐",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/vanq02",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "829cbfe8f56326c9",
+   "provider": "喵喵网络",
+   "region": "国内",
+   "title": "喵喵网络｜vpsknow",
+   "category": "优惠码/折扣",
+   "coupon_code": "vpsknow",
+   "description": "优惠券: vpsknow",
+   "evidence": "优惠券: vpsknow",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/vpnmiao",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ccd8b9d7cea32003",
+   "provider": "熊猫cloud",
+   "region": "国内",
+   "title": "熊猫cloud｜88888（8折）",
+   "category": "优惠码/折扣",
+   "coupon_code": "88888",
+   "description": "优惠券: 88888（8折）",
+   "evidence": "优惠券: 88888（8折）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/cly",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f75fe79bb17bf6d2",
+   "provider": "锦云",
+   "region": "国内",
+   "title": "锦云｜2026888（8折）",
+   "category": "优惠码/折扣",
+   "coupon_code": "2026888",
+   "description": "优惠券: 2026888（8折）",
+   "evidence": "优惠券: 2026888（8折）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/jinyun",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7f3d56611f9fd23",
+   "provider": "秒秒云",
+   "region": "国内",
+   "title": "秒秒云｜j4u5eVFw（8折）",
+   "category": "优惠码/折扣",
+   "coupon_code": "j4u5eVFw",
+   "description": "优惠券: j4u5eVFw（8折）",
+   "evidence": "优惠券: j4u5eVFw（8折）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/miaomiaoyun",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5716ccc6c9d3ffd",
+   "provider": "极速Cloud",
+   "region": "国内",
+   "title": "极速Cloud｜ikds88（9折）",
+   "category": "优惠码/折扣",
+   "coupon_code": "ikds88",
+   "description": "优惠码: ikds88（9折）",
+   "evidence": "优惠码: ikds88（9折）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/jscloud",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af7802e43d56cc34",
+   "provider": "Fastlink",
+   "region": "国内",
+   "title": "Fastlink｜iYDaff（指定套餐9折，长期有效）；季付95折/半年付9折/年付8折（指定套餐，无需码）",
+   "category": "优惠码/折扣",
+   "coupon_code": "iYDaff",
+   "description": "优惠码: iYDaff（指定套餐9折，长期有效）；季付95折/半年付9折/年付8折（指定套餐，无需码）",
+   "evidence": "优惠码: iYDaff（指定套餐9折，长期有效）；季付95折/半年付9折/年付8折（指定套餐，无需码）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/fastlink",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": "长期有效",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dcf918c37113928a",
+   "provider": "肯の机",
+   "region": "国内",
+   "title": "肯の机｜RE824（95折，结账页复核）",
+   "category": "优惠码/折扣",
+   "coupon_code": "RE824",
+   "description": "优惠券: RE824（95折，结账页复核）",
+   "evidence": "优惠券: RE824（95折，结账页复核）",
+   "source_id": "everett-airports",
+   "source_name": "机场推荐清单·免费试用与优惠（GitHub everett7623）",
+   "source_url": "https://github.com/everett7623/airport-recommendations-2026",
+   "provider_url": "https://go.uukk.de/kendeji",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：机场推荐清单·免费试用与优惠（GitHub everett7623）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2e01c397dca59fa",
+   "provider": "光年梯",
+   "region": "国内",
+   "title": "光年梯｜采用 IPLC 专线，整体稳定性和性价比表现突出。使用优惠码 GNT80（89 元年付套餐除",
+   "category": "优惠码/折扣",
+   "coupon_code": "GNT80",
+   "description": "采用 IPLC 专线，整体稳定性和性价比表现突出。使用优惠码 GNT80（89 元年付套餐除外）后，110GB 月套餐约 15 元/月。最高支持 2.5Gbps 带宽，不限设备数量，不限速，高峰期表现优秀。官方客户端体验很好，但目前暂不支持 Clash、Shadowrocket 等第三方订阅。",
+   "evidence": "采用 IPLC 专线，整体稳定性和性价比表现突出。使用优惠码 GNT80（89 元年付套餐除外）后，110GB 月套餐约 15 元/月。最高支持 2.5Gbps 带宽，不限设备数量，不限速，高峰期表现优秀。官方客户端体验很好，但目前暂不支持 Clash、Shadowrocket 等第三方订阅。",
+   "source_id": "zuimengyun-airports",
+   "source_name": "便宜好用机场·注册送体验（GitHub zuimengyun）",
+   "source_url": "https://github.com/zuimengyun/pianyijichang",
+   "provider_url": "https://fdjsi8djd.guangnnt.homes/#/?code=QU2sC3wv",
+   "trust_level": "third_party",
+   "status": "待验证",
+   "status_note": null,
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": null,
+   "expiry_text": null,
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：便宜好用机场·注册送体验（GitHub zuimengyun）",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "299c4f51ccd6eee3",
+   "provider": "DoroCloud机场",
+   "region": "国内",
+   "title": "DoroCloud机场｜8.8折 不限时套餐 已过期（2026-12-30）（码：Merry Christmas lifetime）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Merry Christmas lifetime",
+   "description": "8.8折 不限时套餐 已过期（2026-12-30）",
+   "evidence": "8.8折 不限时套餐 已过期（2026-12-30）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/doro01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-30）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-30",
+   "expiry_text": "已过期（2026-12-30）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "219ccf0ec2628138",
+   "provider": "DoroCloud机场",
+   "region": "国内",
+   "title": "DoroCloud机场｜9.0折 月付套餐 已过期（2026-12-30）（码：Merry Christmas month）",
+   "category": "优惠码/折扣",
+   "coupon_code": "Merry Christmas month",
+   "description": "9.0折 月付套餐 已过期（2026-12-30）",
+   "evidence": "9.0折 月付套餐 已过期（2026-12-30）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/doro01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-30）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-30",
+   "expiry_text": "已过期（2026-12-30）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "07977d80798bb7f9",
+   "provider": "DengTa灯塔加速器机场",
+   "region": "国内",
+   "title": "DengTa灯塔加速器机场｜8.0折 入门套餐 已过期（2026-12-12）（码：ZK8MCA9HUQAW）",
+   "category": "优惠码/折扣",
+   "coupon_code": "ZK8MCA9HUQAW",
+   "description": "8.0折 入门套餐 已过期（2026-12-12）",
+   "evidence": "8.0折 入门套餐 已过期（2026-12-12）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/dt01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-12）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-12",
+   "expiry_text": "已过期（2026-12-12）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b931c63343d4761",
+   "provider": "DengTa灯塔加速器机场",
+   "region": "国内",
+   "title": "DengTa灯塔加速器机场｜8.0折 轻量套餐 已过期（2026-12-12）（码：M7EGFNXA3DBD）",
+   "category": "优惠码/折扣",
+   "coupon_code": "M7EGFNXA3DBD",
+   "description": "8.0折 轻量套餐 已过期（2026-12-12）",
+   "evidence": "8.0折 轻量套餐 已过期（2026-12-12）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/dt01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-12）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-12",
+   "expiry_text": "已过期（2026-12-12）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3ddebadf6d9dd0d7",
+   "provider": "DengTa灯塔加速器机场",
+   "region": "国内",
+   "title": "DengTa灯塔加速器机场｜7.5折 VIP套餐 已过期（2026-12-12）（码：DU6BFAFEXXH7）",
+   "category": "优惠码/折扣",
+   "coupon_code": "DU6BFAFEXXH7",
+   "description": "7.5折 VIP套餐 已过期（2026-12-12）",
+   "evidence": "7.5折 VIP套餐 已过期（2026-12-12）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/dt01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-12）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-12",
+   "expiry_text": "已过期（2026-12-12）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "df89b62f432c00ea",
+   "provider": "DengTa灯塔加速器机场",
+   "region": "国内",
+   "title": "DengTa灯塔加速器机场｜7.5折 SVIP套餐 已过期（2026-12-12）（码：E364E28AMZ5D）",
+   "category": "优惠码/折扣",
+   "coupon_code": "E364E28AMZ5D",
+   "description": "7.5折 SVIP套餐 已过期（2026-12-12）",
+   "evidence": "7.5折 SVIP套餐 已过期（2026-12-12）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/dt01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-12）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-12",
+   "expiry_text": "已过期（2026-12-12）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "701a7e974581ee79",
+   "provider": "NianYun念云机场",
+   "region": "国内",
+   "title": "NianYun念云机场｜8.6折 小而美、恰到好、大满足、大满足Pro：月付和季付 已过期（2026-12-25）（码：1212）",
+   "category": "优惠码/折扣",
+   "coupon_code": "1212",
+   "description": "8.6折 小而美、恰到好、大满足、大满足Pro：月付和季付 已过期（2026-12-25）",
+   "evidence": "8.6折 小而美、恰到好、大满足、大满足Pro：月付和季付 已过期（2026-12-25）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xny01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-25）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-25",
+   "expiry_text": "已过期（2026-12-25）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eefcc53325f3d7f1",
+   "provider": "GugaCloud咕嘎云(奈云)机场",
+   "region": "国内",
+   "title": "GugaCloud咕嘎云(奈云)机场｜8.5折 Basic 折扣套餐 已过期（2026-12-17）（码：2026DOUBLE12BASIC）",
+   "category": "优惠码/折扣",
+   "coupon_code": "2026DOUBLE12BASIC",
+   "description": "8.5折 Basic 折扣套餐 已过期（2026-12-17）",
+   "evidence": "8.5折 Basic 折扣套餐 已过期（2026-12-17）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/gu01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-17）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-17",
+   "expiry_text": "已过期（2026-12-17）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7534d4f0ddc5cc22",
+   "provider": "GugaCloud咕嘎云(奈云)机场",
+   "region": "国内",
+   "title": "GugaCloud咕嘎云(奈云)机场｜7.0折 常规套餐 已过期（2026-12-17）（码：2026DOUBLE12）",
+   "category": "优惠码/折扣",
+   "coupon_code": "2026DOUBLE12",
+   "description": "7.0折 常规套餐 已过期（2026-12-17）",
+   "evidence": "7.0折 常规套餐 已过期（2026-12-17）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/gu01",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-17）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-17",
+   "expiry_text": "已过期（2026-12-17）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c309090fcef11db9",
+   "provider": "M78星云机场",
+   "region": "国内",
+   "title": "M78星云机场｜8.5折 季付 已过期（2026-12-16）（码：season85）",
+   "category": "优惠码/折扣",
+   "coupon_code": "season85",
+   "description": "8.5折 季付 已过期（2026-12-16）",
+   "evidence": "8.5折 季付 已过期（2026-12-16）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xy03",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-16）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-16",
+   "expiry_text": "已过期（2026-12-16）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2960c09f2275202c",
+   "provider": "M78星云机场",
+   "region": "国内",
+   "title": "M78星云机场｜8.2折 半年付 已过期（2026-12-16）（码：halfyear82）",
+   "category": "优惠码/折扣",
+   "coupon_code": "halfyear82",
+   "description": "8.2折 半年付 已过期（2026-12-16）",
+   "evidence": "8.2折 半年付 已过期（2026-12-16）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xy03",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-16）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-16",
+   "expiry_text": "已过期（2026-12-16）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fb8ed7ec124c295",
+   "provider": "M78星云机场",
+   "region": "国内",
+   "title": "M78星云机场｜8折 年付 已过期（2026-12-16）（码：year80）",
+   "category": "优惠码/折扣",
+   "coupon_code": "year80",
+   "description": "8折 年付 已过期（2026-12-16）",
+   "evidence": "8折 年付 已过期（2026-12-16）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/xy03",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-12-16）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-12-16",
+   "expiry_text": "已过期（2026-12-16）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a537ec6f21ab863",
+   "provider": "Taffy塔菲云机场",
+   "region": "国内",
+   "title": "Taffy塔菲云机场｜7.0折 全场月度周期之上套餐 已过期（2026-11-28）（码：黑色幽默了）",
+   "category": "优惠码/折扣",
+   "coupon_code": "黑色幽默了",
+   "description": "7.0折 全场月度周期之上套餐 已过期（2026-11-28）",
+   "evidence": "7.0折 全场月度周期之上套餐 已过期（2026-11-28）",
+   "source_id": "vpspo-coupons",
+   "source_name": "VPSPO 机场优惠码动态（GitHub tbnei）",
+   "source_url": "https://github.com/tbnei/JiChangTuiJian",
+   "provider_url": "https://to.iix.im/vanq02",
+   "trust_level": "third_party",
+   "status": "已过期",
+   "status_note": "已过有效期（2026-11-28）",
+   "risk_flag": "第三方汇总信息，非服务商官方页面，请以官网结算页为准",
+   "expires_at": "2026-11-28",
+   "expiry_text": "已过期（2026-11-28）",
+   "first_seen": "2026-12-31T12:50:26+00:00",
+   "last_seen": "2026-12-31T12:50:26+00:00",
+   "last_checked": "2026-12-31T12:50:26+00:00",
+   "history": [
+    {
+     "event": "首次发现",
+     "detail": "来源：VPSPO 机场优惠码动态（GitHub tbnei）；来源标注/日期显示已过期",
+     "at": "2026-12-31T12:50:26+00:00"
+    }
+   ]
+  }
+ ],
+ "last_run": {
+  "id": 1,
+  "started_at": "2026-12-31T12:50:25+00:00",
+  "finished_at": "2026-12-31T12:50:29+00:00",
+  "ok": 1,
+  "sources_total": 12,
+  "sources_ok": 12,
+  "sources_error": 0,
+  "deals_total": 114,
+  "deals_active": 101,
+  "deals_new": 114,
+  "marked_expired": 0,
+  "note": null
+ }
+}
